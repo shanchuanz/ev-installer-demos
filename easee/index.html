@@ -1,0 +1,177 @@
+<!doctype html><html lang="zh-CN"><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Easee Installer · 中文交互预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9eef6;color:#172520;font:14px Arial,"Microsoft Yahei",sans-serif;height:100vh;height:100dvh;display:flex;align-items:center;justify-content:center;gap:clamp(16px,4vw,64px);overflow:hidden}button,input,textarea,select{font:inherit;color:inherit;cursor:pointer;max-width:100%}button{background:none;border:0;padding:9px;border-radius:6px}button:hover{filter:brightness(.94);background-color:#1830220b}button:active{opacity:.7}button:disabled{opacity:.47;cursor:default}button:focus-visible{outline:2px solid #45b2ff}a{color:#007338}aside{width:233px;overflow:auto;max-height:94%;scrollbar-width:thin}aside h1{font-size:26px;letter-spacing:-1px;margin:8px 0}aside p,aside li,#modal p{font-size:13px;line-height:1.8;color:#53635b}aside small{letter-spacing:1.7px;font-weight:bold;color:#31629a;font-size:11px}#rail button{width:100%;text-align:left;padding:10px 12px;font-size:13px;display:flex;gap:14px}#rail em{font:12px monospace;opacity:.65}#rail .active{color:white;background:#172942}#notes{background:#ffffffb8;padding:18px;border-radius:18px}aside h3{margin:10px 0}hr{border:none;border-bottom:1px solid #dbe2de;margin:16px 0}section{width:min(390px,100%);height:min(844px,96%);background:#efefef;border:6px solid #12211b;border-radius:37px;overflow:hidden;display:flex;flex-direction:column;position:relative;box-shadow:0 16px 44px #233b3026;color:#171717}header,#ios{background:#00892f;color:white;display:flex;align-items:center;justify-content:space-between;flex:none}#ios{padding:11px 22px 3px;font-weight:bold;font-size:12px;color:#081b10}#ios i{background:#080c0b;width:100px;height:25px;border-radius:25px;position:absolute;left:50%;transform:translateX(-50%)}header{border-bottom:1px solid #ffffff42;min-height:50px;text-align:center;line-height:1.3;padding:4px}header button{width:48px;min-height:40px;color:white;font-size:20px;display:grid;place-items:center;position:relative}header small{font-size:13px;display:block}header button sup{font-size:10px;position:absolute;top:1px;right:2px;background:#e64022;border-radius:10px;padding:2px 4px}main{overflow:auto;min-height:0;flex:1;scrollbar-width:thin;overscroll-behavior:contain}#bar{height:22px;display:grid;place-items:center;flex:none}#bar:after{content:"";width:126px;height:5px;background:#111;border-radius:10px}.date{padding:4px 10px;color:white;font-weight:bold;background:#171717;font-size:16px}.date:first-child{background:#00892f}.tile{border-radius:0;width:100%;display:flex;text-align:left;align-items:center;padding:8px 11px;gap:8px;line-height:1.22;font-size:13px}.tile div{border-left:5px solid #bde7f4;padding-left:8px;flex:1}.tile b{font-size:12px}.tile svg{color:#135285}.tile .started{border-color:#61c974}.tile .paused{border-color:#edaa42}.tile .closed{border-color:#939b98}svg{vertical-align:middle;flex-shrink:0}.pad{padding:8px}.box{background:white;border-radius:5px;margin:0 0 8px;padding:12px;box-shadow:0 1px 4px #0002;overflow-wrap:anywhere}.row,.line,.actions,.head{display:flex;align-items:center;justify-content:space-between;gap:6px}.head,.line{width:100%;text-align:left;padding:13px 10px;font-size:16px}.line{font-size:14px;border-bottom:1px solid #e6e6e6;border-radius:0}.head span{margin-left:auto;color:#116395}.fold{padding:0}.body{padding:0 10px 12px}.actions{margin-bottom:7px}.actions button,.green,.light,.dark{flex:1;background:#07599c;color:white;border-radius:24px;padding:11px 6px;font-size:13px}.actions button:disabled{background:#cbcbca;color:#444;opacity:1}.green,.light,.dark{background:#00892f;width:100%;display:block;margin:10px 0 0;font-weight:bold}.light{color:#173924;background:#e1eee6}.dark,.actions .dark{background:#202020}.actions .green,.actions .dark{margin:0}.alert{background:#d71652;color:white;padding:10px;border-radius:4px;margin:0 0 8px;font-size:13px;text-align:left;width:100%}.info{background:#e1f4e7;color:#08582c;padding:9px;margin-bottom:8px}.box p,.box small,.body p{color:#565d58;line-height:1.4;font-size:13px;margin:5px 0 12px}input,textarea,select{background:white;border:1px solid #adb7b2;padding:10px;width:100%;border-radius:4px;margin:6px 0 10px;cursor:auto}label{display:block;margin:10px 0}.req{color:#008932}.pair{display:flex;flex:none}.pair button{border-radius:2px;background:#191919;color:white;font-size:12px;padding:11px}.pair .chosen{background:#00892f}.media{display:flex;align-items:center;justify-content:space-between;margin:14px 0;gap:5px}.media button{padding:6px}.media div:first-child{flex:1}.media p{margin:3px 0}.overlay{position:absolute;inset:0;background:#0006;z-index:4;display:flex;align-items:end}.sheet{background:white;border-radius:17px 17px 0 0;padding:18px;width:100%;max-height:95%;overflow:auto}.sheet h3{margin:0 0 12px}.drawer{height:100%;width:80%;border-radius:0;max-height:100%}#notice{position:absolute;bottom:32px;left:12px;right:12px;pointer-events:none;z-index:8;text-align:center}#notice span{background:#142c23;color:white;padding:12px;border-radius:9px;display:inline-block;font-size:13px}canvas{width:100%;touch-action:none;background:#fff;display:block;border:1px solid #bfcac3;cursor:crosshair}img,video{max-width:100%;max-height:300px;display:block;margin:auto}.doc{background:white;padding:18px;margin:10px 0;min-height:420px;font-size:10px}.doc table{border-collapse:collapse;width:100%;margin:14px 0}.doc td{border:1px solid #aaa;padding:7px}.doc h3{text-align:center;margin-top:42px}.fab{position:sticky;bottom:14px;margin-left:auto;display:block;background:#00892f;color:white;padding:14px;box-shadow:0 3px 9px #0004;border-radius:12px}.fab:hover{background:#007a29}footer{display:none}.mini{font-size:12px}.network{display:flex;gap:6px}.network button{font-size:12px;border:1px solid #acbeb3;flex:1}.network .active{background:#172942;color:white}#rail{margin:14px 0}.note{padding:7px 0;display:flex;gap:9px;align-items:center;font-size:13px}.note i{width:9px;height:9px;border-radius:50%;background:#becac4}.note .on{background:#00892f}
+@media(max-width:1000px){#notes{display:none}}@media(max-width:740px),(max-height:540px){aside{display:none}body{flex-direction:column;gap:0}footer{display:flex;align-items:center;width:min(440px,100%);gap:5px;flex:none;padding:5px}footer select{min-width:0;flex:1;padding:6px;margin:0;font-size:13px}footer button{background:white;font-size:12px;padding:8px;white-space:nowrap}section{flex:1;min-height:0;width:min(440px,100%);height:auto;max-height:844px;border:none;border-radius:14px 14px 0 0}#ios{display:none}#bar{height:14px}header{min-height:42px;padding:0}.doc{min-height:0}}@media(max-height:490px){#bar{display:none}.tile{padding:6px 10px}.actions button{padding:9px 4px}.sheet{padding:12px}canvas{max-height:135px}.date{font-size:14px}}
+
+body{color:#142741}section{background:#f4f6fa;color:#192437;border-color:#101c2c}#ios,header{background:#fff;color:#121f30}header{border-bottom:1px solid #e8eaf0}header button{color:#142741}#ios i{background:#111}header b{font-size:16px}#bar{background:white}.pad{padding:16px}main{scrollbar-width:none}.box{padding:0 14px;border-radius:14px;box-shadow:0 1px 2px #1228480b;margin:0 0 14px}.line{padding:16px 0;min-height:54px;text-align:left;border-bottom:1px solid #edf0f4;gap:10px}.line:last-child{border:0}.line span{color:#627187;display:flex;align-items:center;gap:6px}.line b{font-weight:500;flex:1;overflow-wrap:anywhere}.line svg{color:#356ab1}.line span svg{color:#a0aaba}.line small{display:block;margin:4px 0 0;font-size:12px;color:#748192}.sheet{padding:18px 18px 26px}.green,.light{border-radius:12px;font-size:15px;min-height:48px;background:#1761da;color:white;font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px}.green:hover{background:#1256c8}.light{color:#155ecc;background:#e4edfc}.light:hover{background:#d9e7fe}.muted,main p{color:#647287;line-height:1.55;font-size:14px}h2{font-size:25px;letter-spacing:-.7px;margin:8px 0 12px}h4{font-size:13px;color:#63718a;margin:20px 3px 10px}label{font-weight:500;color:#42516a;font-size:13px;margin:14px 0}input,select{font-size:16px;border-radius:10px;padding:14px;border:1px solid #d9e0ea;color:#142741;margin-bottom:0}input:focus{outline:2px solid #5a8ee3}input[type=checkbox]{width:auto;margin:0 8px 0 0;accent-color:#1761da}.hero{background:#102848;border-radius:18px;overflow:hidden;margin-bottom:14px;color:white;padding:18px 18px 15px;text-align:left;width:100%;position:relative}.hero:hover{background:#102848}.hero strong{font-size:22px;letter-spacing:-.7px;display:block;margin-bottom:6px}.hero small{color:#bacdea}.hero svg{width:100%;height:auto;display:block;margin:4px 0 0}.pill{display:inline-block;padding:6px 9px;border-radius:20px;font-size:12px;color:#146648;background:#dcf4ec}.metric{background:white;text-align:center;border-radius:14px;padding:26px 8px;margin:18px 0}.metric input{font-size:44px;width:132px;border:0;background:#f2f6fc;text-align:center;padding:10px;margin:0 6px;font-weight:600}.metric button{font-size:26px;color:#2566d4;background:#edf4ff;border-radius:50%;width:42px;height:42px;line-height:20px}.art{height:185px;background:radial-gradient(circle,#fff 0,#e4eeff 72%);border-radius:17px;display:grid;place-items:center;margin-bottom:18px}.art svg{max-height:100%;max-width:100%}.hint{padding:13px;background:#e5edfb;color:#285487;font-size:13px;border-radius:10px;line-height:1.5;margin:12px 0}.danger{color:#be3542}.title{font-weight:600;font-size:16px}.dots{display:flex;gap:4px;margin:2px 0 18px}.dots i{height:4px;border-radius:4px;background:#d8dfea;flex:1}.dots i.active{background:#1761da}.spin{width:65px;height:65px;border:5px solid #d7e4f7;border-top-color:#1761da;border-radius:50%;animation:rot 1s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}.good{color:#147959}#rail button{padding:8px 10px}#notes{overflow-wrap:anywhere}.network button{border-color:#aebcd2}.note .on{background:#1963db}.note i{background:#ccd6e4}.note{padding:6px 0}a{color:#2664a6}#notes p{color:#495b76}#notes a{font-size:13px}.mid{display:none}@media(max-width:1000px){.mid{display:block;background:white;margin-top:10px}}@media(max-height:500px){.hero svg{width:40%;max-height:96%;margin:0;position:absolute;right:4px;top:1px}.hero{padding:14px}.hero strong{font-size:18px}.art{height:100px}.pad{padding:12px}.line{min-height:42px;padding:10px 0}h2{font-size:20px}.metric{padding:10px}.metric input{font-size:26px}.green,.light{min-height:42px}}
+body,button,input,select,textarea{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif}button{line-height:1.4}main{line-height:1.45}header small{font-size:12px}aside h1,main h2,.hero strong{letter-spacing:0}#rail button{line-height:1.25}nav button{white-space:nowrap;font-size:12px}.pair button{white-space:nowrap}.line{overflow-wrap:anywhere}#rail em{flex:none}.art{display:flex;align-items:center;justify-content:center;overflow:hidden}.art svg{max-height:100%;pointer-events:none}</style>
+<aside><small>安装助手　 /　 03</small><h1>Easee Installer</h1><div>站点配置 · 交互模拟</div><button class="mid" data-a="guide">查看当前页面说明</button><div id="rail"></div><div id="tools" class="network"></div></aside>
+<footer><select id="pick" aria-label="页面"></select><button data-a="guide">说明</button><button data-a="net" id="mode"></button><button data-a="reset">重置</button></footer>
+<section><div id="ios"><span>9:41</span><i></i><span>▮▮▮　◒　▰</span></div><header></header><main></main><div id="bar"></div><div id="modal"></div><div id="notice"></div></section><aside id="notes"></aside>
+<script>
+(()=>{
+const $=q=>document.querySelector(q),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const paths={menu:'M3 6h18M3 12h18M3 18h18',back:'M15 4l-8 8 8 8',next:'M9 5l7 7-7 7',add:'M12 4v16M4 12h16',home:'M3 10l9-8 9 8v11h-7v-7h-4v7H3Z',office:'M4 22V3h12v19M16 10h5v12H2M8 7h4M8 11h4M8 15h4',bolt:'M14 2L4 14h7l-1 8 10-13h-7Z',bt:'M5 6l13 12-6 5V1l6 5L5 18',wifi:'M2 8q10-9 20 0M6 12q6-6 12 0M9 16q3-3 6 0M12 20h.1',cloud:'M6 19a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11Z M8 13l3 3 6-6',user:'M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21q0-7 8-7t8 7',tool:'M14 4a6 6 0 0 0-2 7l-9 8 2 2 9-8a6 6 0 0 0 7-7l-4 4-3-3 3-4z',nfc:'M4 4h16v16H4zM8 16V8l8 8V8',tick:'M4 13l5 5L20 6',pin:'M12 22Q4 14 4 10a8 8 0 1 1 16 0q0 4-8 12M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0',list:'M3 5h18M3 12h18M3 19h18',device:'M5 3h14v13l-5 5h-4l-5-5zM12 6v6',signal:'M4 20v-3m5 3v-8m5 8V8m5 12V4'}
+const I=(n,w=21)=>'<svg width="'+w+'" height="'+w+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[n]+'"/></svg>'
+const B=(a,t,c='',d=false)=>'<button class="'+c+'" data-a="'+a+'" '+(d?'disabled':'')+'>'+t+'</button>',P=(a,t='继续',d)=>B(a,t,'green',d),O=(a,t)=>B(a,t,'light'),L=(a,t,icon='',r='',sub='')=>B(a,(icon?I(icon):'')+'<b>'+t+(sub?'<small>'+sub+'</small>':'')+'</b><span>'+r+I('next',15)+'</span>','line'),C=t=>'<div class="box">'+t+'</div>',T=t=>'<p>'+t+'</p>',H=t=>'<h2>'+t+'</h2>',A=t=>'<div class="art">'+t+'</div>',hint=t=>'<div class="hint">'+t+'</div>',tag=t=>'<span class="pill">'+t+'</span>',h=t=>'<h4>'+t+'</h4>'
+const house='<svg viewBox="0 0 310 140"><g fill="none" stroke="#779fd0" stroke-width="1.2" stroke-linejoin="round"><path d="M5 94L162 28l144 59-143 50z" fill="#19365c"/><path d="M55 57l70-28 74 27v46l-72 24-72-26z" fill="#244774"/><path d="M55 57l36-44 70 25 38 18-72 26z" fill="#4772a4"/><path d="M55 57l36-44 36 69v44l-72-26z" fill="#2e5986"/><path d="M91 13l72-10 36 53-72 26z" fill="#31537f"/><path d="M106 19l51-10 24 36-50 15zM123 16l25 39m-9-43 25 38m-46-11 52-12" fill="#1b3858"/><path d="M70 105V65l21 8v39M141 120V87l48-17v35" fill="#152e50"/><path d="M141 96l48-17m-48 26 48-17m-48 26 48-17"/><path d="M100 71l16 6v18l-16-6z" fill="#91e6ff"/><path d="M91 111l37 15 93-30 22 8V64" stroke="#62e4fb" stroke-width="2" stroke-dasharray="4 3"/><path d="M229 101l14-5 16 6-15 6zM241 100V72h5v28" fill="#50759a"/><path d="M231 47l23 4v22l-11 9-12-13z" fill="#f9fcff"/><path d="M243 55v11" stroke="#00abd7" stroke-width="3"/><path d="M253 59q22 0 9 26t-16-7" stroke="#96d9ff" stroke-width="2"/></g></svg>'
+const charger='<svg viewBox="0 0 300 180" width="300" height="180"><defs><linearGradient id="b"><stop stop-color="#485465"/><stop offset="1" stop-color="#121c2a"/></linearGradient></defs><ellipse cx="146" cy="166" rx="44" ry="4" fill="#d0dbee"/><path d="M96 28Q96 17 110 17H190Q204 17 204 28L200 109Q198 118 160 149Q150 156 140 149Q102 118 100 109Z" fill="url(#b)"/><text x="150" y="43" text-anchor="middle" font-size="12" fill="#fff">easee</text><path d="M150 55V90" stroke="#60e1fb" stroke-width="4" stroke-linecap="round"/><circle cx="150" cy="117" r="16" fill="#0f1925" stroke="#556574"/><path d="M219 59q13 10 0 20m8-26q21 16 0 32m8-40q33 24 0 48" stroke="#2773db" stroke-width="3" fill="none" stroke-linecap="round"/></svg>'
+const scenes=[
+['home','安装首页','从新建站点开始，或搜索历史站点。首页布局为模拟。'],
+['login','登录与注册','Easee 账号在多个产品间通用。使用示例身份，不要输入真实凭据。'],
+['companies','安装商公司','从菜单进入 安装商公司，点右上角加号创建或加入公司。'],
+['type','选择安装类型','家用和商用共用建站流程，商用需要地址，并增加运营商选择。'],
+['info','站点资料','家用名称和安装商参考号可选。商用站点需填写名称与地址。'],
+['operator','商用运营商','商用建站独有的选择步骤。这里使用虚构的运营商。'],
+['main','主保险丝','录入后创建站点，需要联网。页面数值仅用于交互演示。'],
+['circuit','回路配置','填写回路名称、保险丝值和额定电流。演示按官方界面的默认比例联动。'],
+['wifi','连接网络','可手动输入、选取模拟网络，或跳过 Wi-Fi。'],
+['method','选择配置方式','NFC 可以连续写入背板。蓝牙按信号强度列出充电桩，需要逐台连接。'],
+['nfc','NFC 背板写入','扫描、命名车位，再添加另一块背板。可模拟读取失败与重试。'],
+['bt','蓝牙设备配置','选择附近设备，查看配置进度。成功后返回列表，可继续配置其他设备。'],
+['summary','多回路与云同步','完成一条回路后可新增回路或上传。切换离线可体验等待同步。'],
+['sites','查找已有站点','按名称或地址搜索示例站点，点击查看站点结构。'],
+['overview','站点总览','逐级查看站点、回路、背板。修改网络或回路资料后需重新配置背板。'],
+['equal','负载均衡器 配置','体验站点中添加与查看负载管理设备。设备响应与读数为模拟。'],
+['transfer','业主交接','此处切换至 Easee 管理后台。邀请业主可选择邮件或链接。可撤销待处理邀请。'],
+['tools','检查与擦除背板','模拟扫描背板、查看归属、申请权限和确认擦除。仅修改虚拟数据。'],
+['local','蓝牙离线维护','离线设备可经蓝牙查看信息、重设网络和重启。']]
+let page,sites,s,c,stack,online,companies,form,devices,selected,busy,timer,erased,group
+function circuit(n=1){return {name:String(n),fuse:20,rated:16,wifi:'北欧访客网络',items:[]}}
+function site(name='',address='',type='家用'){return {name,address,type,country:'挪威',main:40,circuits:[],synced:false,operator:'北欧充电',owner:'',equal:false}}
+function reset(){sites=[site('峡湾住宅','斯塔万格峡湾街8号'),site('港口停车场','卑尔根码头街12号','商用'),site('白桦巷住宅','奥斯陆白桦路4号')];sites.forEach((q,i)=>{let a=circuit();a.items.push({name:'车位 01',id:'EH'+(2710+i),via:'NFC'});q.circuits=[a];q.synced=true});s=sites[0];c=s.circuits[0];online=true;companies=['北欧电气公司'];form={};devices=['EN102481','EN102509','EN102613'];selected='';erased=false;root('home')}
+const F=(k,t,v='',type='text')=>'<label>'+t+'<input data-k="'+k+'" type="'+type+'" value="'+esc(v)+'"></label>'
+const S=(k,t,opts,v)=>'<label>'+t+'<select data-k="'+k+'">'+opts.map(x=>'<option '+(x===v?'selected':'')+'>'+x+'</option>').join('')+'</select></label>'
+function modal(t,content){$('#modal').innerHTML='<div class="overlay"><div class="sheet"><h3>'+t+'</h3>'+content+O('close','关闭')+'</div></div>'}
+function toast(t){clearTimeout(timer);$('#notice').innerHTML='<span>'+t+'</span>';timer=setTimeout(()=>$('#notice').innerHTML='',2200)}
+function root(x){stack=[];page=x;render()}
+function go(x){if(page!==x)stack.push({page,s,c});page=x;render()}
+function back(){let last=stack.pop();if(last){page=last.page;s=last.s;c=last.c;render()}else root('home')}
+function jump(x){stack=[];form={};online=true;selected='';s=sites.find(q=>q.synced)||sites.at(-1);c=s.circuits[0]||circuit();if(['type','info','operator','main','circuit','wifi','method','nfc','bt','summary'].includes(x)){s=site('花园住宅','奥斯陆公园路12号',x==='operator'?'商用':'家用');c=circuit();if(['wifi','method','nfc','bt','summary'].includes(x))s.circuits=[c];if(x==='summary')c.items=[{name:'车位 01',id:'DEMO01',via:'NFC'}]}root(x)}
+function guide(){let sc=scenes.find(x=>x[0]===group)||scenes[0];return '<small>交互说明</small><h3>'+sc[1]+'</h3>'+T(sc[2])+'<hr><b>建站进度</b>'+['填写站点信息','添加回路','配置充电设备','同步至云端','业主接受邀请'].map((x,i)=>'<div class="note"><i class="'+([sites.includes(s)||s.circuits.length,s.circuits.length,s.circuits.some(a=>a.items.length),s.synced,s.owner][i]?'on':'')+'"></i>'+x+'</div>').join('')+'<hr>'+T('根据官方资料模拟，非真机录屏。布局、示例资料和未公开的反馈为推演。数值不用于施工。不会连接设备、发送邮件或上传资料。')+'<a target="_blank" rel="noopener" href="https://support.easee.com/hc/en-gb/articles/31061238159633-Creating-a-New-Site">官方建站指南 ↗</a><br><br><a target="_blank" rel="noopener" href="https://support.easee.com/hc/en-gb/articles/6802507301905">交接指南 ↗</a>'}
+function count(){return s.circuits.reduce((a,b)=>a+b.items.length,0)}
+function structure(){return C(s.circuits.map((a,i)=>L('openCircuit:'+i,'回路 '+esc(a.name),'bolt',a.items.length+' 台设备',a.fuse+' A · '+esc(a.wifi||'无无线网络'))).join('')+L('newCircuit','添加其他回路','add'))}
+function listing(q=''){return C(sites.map((z,k)=>(z.name+' '+z.address).toLowerCase().includes(q.toLowerCase())?L('site:'+k,esc(z.name),'pin','',esc(z.address||z.country)):'').join('')||T('没有匹配的站点'))}
+function updateObj(k,v){let [t,n]=k.split('.');({s,c,form})[t][n]=v}
+function render(){
+clearTimeout(busy);$('#modal').innerHTML=$('#notice').innerHTML=''
+group=({menu:'home',register:'login',join:'companies',create:'companies',assign:'companies',invite:'companies',position:'nfc',scanned:'nfc',config:'bt',done:'summary',pending:'summary',cloud:'summary',detail:'overview',device:'overview',edit:'overview',check:'tools',erase:'tools',result:'tools',users:'transfer',owner:'transfer',manage:'local',network:'local',equalScan:'equal'})[page]||page
+$('#rail').innerHTML=scenes.map(([x,t],i)=>B('jump:'+x,'<em>'+String(i+1).padStart(2,'0')+'</em>'+t,x===group?'active':'')).join('')
+$('#pick').innerHTML=scenes.map(([x,t])=>'<option value="'+x+'" '+(group===x?'selected':'')+'>Easee · '+t+'</option>').join('')
+$('#tools').innerHTML=B('net',online?'● 切换离线':'○ 恢复联网','active')+B('reset','重置');$('#mode').textContent=online?'在线':'离线';$('#notes').innerHTML=guide()
+const titles={home:'安装商',menu:'菜单',type:'新建站点',info:'站点信息',main:'主保险丝',operator:'运营商',circuit:'站点结构',wifi:'连接无线网络',method:'选择配置方式',nfc:'添加背板',bt:'配置充电桩',summary:'站点结构',sites:'我的站点',overview:'站点总览',transfer:'站点所有权',tools:'工具',companies:'安装商公司',local:'附近的充电桩',login:'Easee 账号',register:'创建账号',check:'检查背板',erase:'擦除背板',detail:'回路总览',device:'背板',users:'Easee 管理后台',owner:'Easee 管理后台',equal:'负载均衡器',edit:'编辑回路',join:'加入公司',create:'注册安装商公司',assign:'为公司分配站点',invite:'邀请成员',manage:'充电桩信息',network:'无线网络设置',position:'车位名称'}
+$('header').innerHTML=B(page==='home'?'go:menu':'back',I(page==='home'?'menu':'back'))+'<b>'+ (titles[page]||'Easee 安装助手')+'</b>'+B(page==='companies'?'plus':'guide',page==='companies'?I('add'):'ⓘ')
+let t='',n=s.type==='商用',idx=['type','info','main','circuit','wifi','method'].indexOf(page),configured=devices.filter(d=>c.items.some(u=>u.id===d))
+if(idx>=0)t+='<div class="dots">'+Array.from({length:6},(_,i)=>'<i class="'+(i<=idx?'active':'')+'"></i>').join('')+'</div>'
+switch(page){
+case 'home':t=B('new','<strong>新建站点</strong><small>家用或商用　→</small>'+house,'hero')+C(L('go:sites','我的站点','pin',sites.length)+L('go:local','通过蓝牙连接','bt')+L('go:tools','工具','tool'))+h('最近访问的站点')+listing();break
+case 'menu':t=H('亚历克斯·摩根')+T('alex@example.com')+C(L('go:companies','安装商公司','office')+L('go:sites','我的站点','pin')+L('go:tools','工具','tool')+L('go:local','蓝牙','bt'))+O('guide','关于本演示')+O('root:login','退出登录');break
+case 'login':case 'register':t=A(charger)+H(page==='login'?'欢迎回来':'创建账号')+T('仅供预览，请使用示例账号。')+'<input readonly value="alex@example.com"><input readonly value="••••••••••">'+P('root:home',page==='login'?'登录':'创建演示账号')+(page==='login'?O('go:register','创建账号')+O('forgot','忘记密码？'):'');break
+case 'companies':t=H('我的公司')+C(companies.map(x=>L('company',esc(x),'office','','安装商')).join(''))+P('plus','添加公司');break
+case 'create':case 'join':t=H(page==='join'?'查找所在公司':'公司资料')+F('form.company','公司名称',form.company??'峡湾电气公司')+S('form.country','国家或地区',['挪威','德国','荷兰','法国'],form.country)+P(page==='join'?'request':'assign',page==='join'?'申请加入':'继续');break
+case 'assign':t=H('分配站点')+T('选择要分配给该公司的站点。')+sites.map((z,i)=>'<label><input data-k="form.site'+i+'" type="checkbox" '+(form['site'+i]?'checked':'')+'>'+esc(z.name)+'</label>').join('')+P('go:invite');break
+case 'invite':t=H('邀请成员')+S('form.role','角色',['安装商','管理员'],form.role)+F('form.member','示例邮箱',form.member??'team@example.com')+P('companyDone','邀请并完成')+O('companyDone','跳过');break
+case 'type':t=H('选择安装类型')+T('充电桩安装在哪里？')+C(L('type:家用','家用','home','','独立住宅')+L('type:商用','商用','office','','商业场所或共享停车场'));break
+case 'info':t=H('站点信息')+F('s.name','站点名称'+(n?'':' （选填）'),s.name)+(n?F('s.address','站点地址',s.address):F('s.reference','安装商参考编号（选填）',s.reference))+S('s.country','国家或地区',['挪威','德国','荷兰','法国','西班牙','比利时','英国'],s.country)+P('info');break
+case 'operator':t=H('选择运营商')+C(['北欧充电','城市能源','港湾充电'].map(x=>L('op:'+x,x,'office',s.operator===x?'✓':'')).join(''))+P('go:main');break
+case 'main':case 'circuit':case 'edit':{let m=page==='main',v=m?s.main:c.fuse;t+=H(m?'主保险丝':'回路保险丝')+(m?T('设置站点主保险丝的额定电流。'):F('c.name','回路名称',c.name))+'<div class="metric">'+B('minus','−')+'<input aria-label="Fuse value" type="number" min="1" data-k="'+(m?'s.main':'c.fuse')+'" value="'+esc(v)+'"> A　'+B('plusval','+')+'</div>'+(!m?F('c.rated','额定电流（安培）',c.rated,'number'):'')+(page==='edit'?F('c.wifi','网络名称',c.wifi):'')+hint('示例数值仅供体验，不可用于实际安装。')+P(m?'createSite':page==='edit'?'saveEdit':'saveCircuit',m?'创建站点':'保存');break}
+case 'wifi':case 'network':t=H('连接无线网络')+F('c.wifi','网络名称',c.wifi)+'<label>示例密码<input readonly value="••••••••"></label>'+O('choosewifi','选择无线网络')+P(page==='wifi'?'wifi':'network')+(page==='wifi'?O('skipwifi','暂无可用无线网络'):'');break
+case 'method':t=H('选择配置方式')+A(charger)+C(L('go:nfc','NFC','nfc','','配置充电桩背板')+L('go:bt','蓝牙','bt','','查找附近的充电桩'));break
+case 'nfc':t=H('扫描背板')+A(charger)+T('NFC 模拟扫描 · 回路 '+esc(c.name))+P('scan',c.items.length?'扫描下一块背板':'扫描主背板')+O('fail','模拟扫描失败');break
+case 'position':t=tag('已识别背板')+H('给车位命名')+F('form.position','车位名称',form.position)+P('addplate');break
+case 'scanned':t=A(I('tick',80))+H('背板已添加')+T(esc(c.items.at(-1)?.name))+P('go:nfc','继续添加背板')+O('finishCircuit','完成');break
+case 'bt':t=H('配置充电桩')+T('附近设备，按信号强度排序')+C(devices.map((x,i)=>L('configure:'+x,x,'device',configured.includes(x)?'<b class="good">已配置</b>':I('signal'),['极强','良好','一般'][i])).join(''))+P('finishCircuit','完成',!c.items.length)+O('rescan','重新扫描');break
+case 'config':t=A('<div class="spin"></div>')+H('正在配置充电桩')+T(selected)+O('back','取消');busy=setTimeout(()=>{if(!c.items.some(q=>q.id===selected))c.items.push({name:'车位 '+(c.items.length+1),id:selected,via:'蓝牙'});s.synced=false;back();modal('充电桩配置成功',T(selected+' · 已就绪')+P('finishCircuit','完成')+O('close','继续配置'))},1000);break
+case 'summary':t=H(esc(s.name))+T(count()+' 台设备 · '+s.circuits.length+' 条回路')+structure()+P('upload','上传至云端',!count());break
+case 'pending':t=A(I('cloud',70))+H('等待网络连接')+T('当前演示中的修改尚未同步。')+P('retry','恢复联网并上传');break
+case 'cloud':t=A('<div class="spin"></div>')+H('正在上传至云端');busy=setTimeout(()=>{if(!online)return root('pending');s.synced=true;if(!sites.includes(s))sites.unshift(s);root('done')},800);break
+case 'done':t=A(I('tick',80))+H('站点配置成功')+T(esc(s.name)+' 已同步至云端。')+P('go:transfer','移交站点所有权')+O('go:overview','站点总览')+O('root:home','完成');break
+case 'sites':t='<input id="search" placeholder="搜索站点" aria-label="搜索站点"><div id="results">'+listing()+'</div>'+P('new','新建站点');break
+case 'overview':t=tag(s.synced?'已同步':'有更改待同步')+H(esc(s.name))+T(esc(s.address||s.country)+' · '+s.type)+C(L('siteDetails','站点信息','pin')+L('go:equal','负载均衡器','bolt',s.equal?'已连接':'添加')+L('go:transfer','站点所有权','user',s.owner?'已移交':s.invite?'待接受':''))+h('站点结构')+structure()+(!s.synced?P('upload','上传至云端',!count()):'')+O('root:home','首页');break
+case 'detail':t=H('回路 '+esc(c.name))+C(L('edit','回路设置','tool',c.fuse+' A',esc(c.wifi||'无无线网络')))+h('背板列表')+C(c.items.map((q,i)=>L('device:'+i,esc(q.name),'device',q.stale?'待更新':q.via,q.id)).join('')+L('addmore','添加背板','add'))+O('go:overview','站点总览');break
+case 'device':{let q=c.items[form.idx];if(!q){t=O('root:overview','站点总览');break}t=A(charger)+H(esc(q.name))+T(q.id+' · '+q.via)+(q.stale?hint('配置已更改，请更新此背板。')+P('rewrite','模拟重新配置'):tag('已配置'))+O('back','返回回路');break}
+case 'equal':t=H('Easee 负载均衡器')+A(I('bolt',78))+(s.equal?tag('已连接')+T('EQ1009 · '+esc(s.name))+C(L('reading','电表状态','signal','在线')):T('将示例负载均衡器与当前站点配对。')+P('go:equalScan','添加负载均衡器'));break
+case 'equalScan':t=H('配对负载均衡器')+A(I('nfc',70))+T('示例设备 · EQ1009')+P('pair','模拟配对');break
+case 'transfer':t=H('移交站点所有权')+T(esc(s.name))+hint('下一步将切换至 Easee 管理后台演示，不会发送真实邀请。')+(s.synced?P('go:users','打开 Easee 管理后台 ↗'):P('upload','上传至云端',!count()));break
+case 'users':t=tag('Easee 管理后台 · 网页演示')+H('站点用户')+C(L('role','北欧电气公司','office','安装商')+(s.owner?L('role',esc(s.owner),'user','业主'):''))+(s.invite?h('待接受的邀请')+C(L('revoke',esc(s.invite),'user','撤销'))+P('accept','模拟业主接受邀请'):!s.owner?P('go:owner','邀请用户'):hint('站点所有权已移交。'))+O('root:overview','返回安装助手');break
+case 'owner':t=H('邀请用户')+S('form.channel','邀请方式',['电子邮件','邀请链接'],form.channel)+(form.channel==='邀请链接'?hint('将生成一个示例邀请链接。'):F('form.email','业主邮箱',form.email??'owner@example.com'))+S('form.role2','站点角色',['业主'],'业主')+P('send','邀请');break
+case 'tools':t=H('工具')+C(L('go:check','检查背板','nfc')+L('go:erase','擦除背板','tool')+L('go:local','通过蓝牙连接','bt'));break
+case 'check':case 'erase':t=A(charger)+H(page==='check'?'检查背板':'擦除背板')+T('示例背板 · DEMO-809')+P(page==='check'?'check':'erase','模拟 NFC 扫描')+O('denied','模拟无站点访问权限');break
+case 'result':t=H('DEMO-809')+tag(erased?'未配置':'已配置')+T(erased?'尚未关联站点。':'示例车库 · 回路 1')+(erased?P('another','继续擦除其他背板'):P('go:erase','擦除背板'))+O('root:tools','完成');break
+case 'local':t=H('附近的充电桩')+T('蓝牙 · 本地访问')+C(devices.map(x=>L('local:'+x,x,'bt','附近')).join(''))+O('rescan','重新扫描');break
+case 'manage':t=A(charger)+H(selected)+tag('蓝牙已连接')+C(L('firmware','设备信息','device')+L('go:network','更改无线网络','wifi',esc(c.wifi))+L('restart','重启充电桩','tool'));break
+}
+$('main').innerHTML='<div class="pad">'+(!online?hint('离线 · 演示模式'):'')+t+'</div>';$('main').scrollTop=0
+}
+function upload(){if(!count())return toast('请先添加设备');if(s.circuits.some(a=>a.items.some(x=>x.stale)))return modal('需要更新',T('请先重新配置有更改的背板。')+P('root:overview','站点总览'));root(online?'cloud':'pending')}
+function companyName(){return (form.company??'峡湾电气公司').trim()}
+function change(e){let el=e.target,k=el.dataset.k;if(el.id==='search')$('#results').innerHTML=listing(el.value);if(!k)return;updateObj(k,el.type==='checkbox'?el.checked:el.value);if(k==='c.fuse'){c.rated=Math.round(Number(c.fuse)*8)/10;$('[data-k="c.rated"]').value=c.rated}if(k==='form.channel')render()}
+$('#pick').onchange=e=>jump(e.target.value)
+document.addEventListener('input',change)
+document.addEventListener('click',e=>{
+let el=e.target.closest('[data-a]');if(!el)return;let [a,v]=el.dataset.a.split(':'),i=Number(v)
+$('#modal').innerHTML=''
+switch(a){
+case 'reset':reset();break
+case 'jump':jump(v);break
+case 'go':go(v);break
+case 'root':root(v);break
+case 'back':back();break
+case 'guide':modal('交互说明',guide());break
+case 'net':online=!online;if(page==='cloud')return root('pending');render();toast(online?'在线':'离线');break
+case 'forgot':modal('重置密码',T('使用示例账号继续，不会发送邮件。')+P('root:home','使用演示安装商账号登录'));break
+case 'company':modal('公司账号',T('安装商 · 演示成员')+P('go:sites','查看站点'));break
+case 'plus':modal('安装商公司',L('go:create','创建公司','add')+L('go:join','加入公司','office'));break
+case 'request':if(!companyName())return toast('请输入公司名称');root('companies');toast('模拟申请已提交，等待审核');break
+case 'assign':if(!companyName()||companies.includes(companyName()))return toast('请填写未被使用的公司名称');go('assign');break
+case 'companyDone':companies.push(companyName());root('companies');toast('演示公司已创建');break
+case 'new':form={};s=site();c=circuit();go('type');break
+case 'type':s=site('','',v);c=circuit();go('info');break
+case 'info':if(s.type==='商用'&&(!s.name.trim()||!s.address.trim()))return toast('请输入站点名称和地址');go(s.type==='商用'?'operator':'main');break
+case 'op':s.operator=v;render();break
+case 'minus':case 'plusval':{let d=a==='minus'?-1:1;if(page==='main')s.main=Math.max(1,Number(s.main)+d);else{c.fuse=Math.max(1,Number(c.fuse)+d);c.rated=Math.round(c.fuse*8)/10}render();break}
+case 'createSite':if(!online)return modal('需要联网',T('请联网后再创建站点。')+P('net','恢复联网'));if(!(s.main>0))return toast('请输入大于零的数值');s.name=s.name.trim()||'首页 '+(sites.length+1);if(!sites.includes(s))sites.unshift(s);go('circuit');break
+case 'saveCircuit':case 'saveEdit':if(!c.name.trim()||!(c.fuse>0)||!(c.rated>0)||Number(c.rated)>Number(c.fuse))return toast('请检查回路名称和示例数值');if(a==='saveEdit'){c.items.forEach(x=>x.stale=true);s.circuits[form.editIndex]=c;s.synced=false;root('detail');toast('背板需要更新');break}if(!s.circuits.includes(c))s.circuits.push(c);s.synced=false;go('wifi');break
+case 'newCircuit':c=circuit(s.circuits.length+1);go('circuit');break
+case 'choosewifi':modal('选择无线网络',L('networks','使用充电桩扫描','device')+L('networks','使用手机扫描','wifi'));break
+case 'networks':modal('可用网络',['北欧访客网络','工作室 2','车库无线网络'].map(x=>L('ssid:'+x,x,'wifi')).join(''));break
+case 'ssid':c.wifi=v;render();break
+case 'skipwifi':c.wifi='';go('method');break
+case 'wifi':if(!c.wifi.trim())return toast('请选择无线网络或跳过此步');go('method');break
+case 'network':back();toast('本地网络已保存');break
+case 'fail':modal('无法读取标签',T('尚未写入数据。')+P('scan','重试'));break
+case 'scan':form.position='车位 '+String(c.items.length+1).padStart(2,'0');go('position');break
+case 'addplate':if(!form.position.trim())return toast('请输入车位名称');c.items.push({name:form.position,id:'BP'+(4001+count()),via:'NFC'});s.synced=false;root('scanned');break
+case 'finishCircuit':root('summary');break
+case 'configure':if(c.items.some(x=>x.id===v))return toast('已配置');selected=v;go('config');break
+case 'rescan':toast('扫描完成，发现 3 台设备');break
+case 'upload':upload();break
+case 'retry':online=true;upload();break
+case 'site':s=sites[i];c=s.circuits[0]||circuit();go('overview');break
+case 'siteDetails':modal(esc(s.name),T(esc(s.address||s.country)+' · '+s.type)+T('主保险丝 · '+esc(s.main)+' A')+T('参考编号 · '+esc(s.reference||'—')));break
+case 'openCircuit':c=s.circuits[i];go('detail');break
+case 'edit':form.editIndex=s.circuits.indexOf(c);go('edit');c={...c,items:c.items.map(x=>({...x}))};render();break
+case 'device':form.idx=i;go('device');break
+case 'rewrite':c.items[form.idx].stale=false;render();toast('模拟配置已更新');break
+case 'addmore':go('wifi');break
+case 'pair':s.equal=true;back();toast('负载均衡器已配对');break
+case 'reading':modal('电表状态',T('演示 · 电表在线 · 三相'));break
+case 'role':toast('站点角色 · 演示账号');break
+case 'send':{let link=form.channel==='邀请链接',email=(form.email??'owner@example.com').trim();if(!link&&!/^[^@ ]+@[^@ ]+\.[^@ ]+$/.test(email))return toast('请输入有效的示例邮箱');s.invite=link?'邀请链接':email;back();if(link)modal('示例链接',T('https://example.invalid/invite/demo'));else toast('模拟邀请已创建，未发送真实邮件');break}
+case 'revoke':s.invite='';render();toast('已撤销邀请');break
+case 'accept':s.owner=s.invite;s.invite='';render();break
+case 'check':go('result');break
+case 'denied':modal('需要访问权限',T('此背板属于其他站点。')+P('access','申请访问权限'));break
+case 'access':toast('已模拟提交访问申请');break
+case 'erase':if(erased)return go('result');modal('确认擦除示例背板 DEMO-809？',T('仅移除演示中的虚拟背板，未连接真实设备。')+P('confirmErase','继续'));break
+case 'confirmErase':erased=true;root('result');break
+case 'another':erased=false;root('erase');break
+case 'local':selected=v;go('manage');c=circuit();render();break
+case 'firmware':modal('设备信息',T(selected+' · 演示固件 · 蓝牙'));break
+case 'restart':modal('确认重启充电桩？',P('restartNow','模拟重启'));break
+case 'restartNow':toast('演示充电桩已重启');break
+}
+})
+reset()
+})()
+</script></html>
