@@ -1,0 +1,172 @@
+<!doctype html><html lang="zh-CN"><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jumptech Atom · 中文交互预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8eceb;color:#172520;font:14px Arial,"Microsoft Yahei",sans-serif;height:100vh;height:100dvh;display:flex;align-items:center;justify-content:center;gap:clamp(16px,4vw,64px);overflow:hidden}button,input,textarea,select{font:inherit;color:inherit;cursor:pointer;max-width:100%}button{background:none;border:0;padding:9px;border-radius:6px}button:hover{filter:brightness(.94);background-color:#1830220b}button:active{opacity:.7}button:disabled{opacity:.47;cursor:default}button:focus-visible{outline:2px solid #45b2ff}a{color:#007338}aside{width:233px;overflow:auto;max-height:94%;scrollbar-width:thin}aside h1{font-size:26px;letter-spacing:-1px;margin:8px 0}aside p,aside li,#modal p{font-size:13px;line-height:1.8;color:#53635b}aside small{letter-spacing:1.7px;font-weight:bold;color:#48735c;font-size:11px}#rail button{width:100%;text-align:left;padding:10px 12px;font-size:13px;display:flex;gap:14px}#rail em{font:12px monospace;opacity:.65}#rail .active{color:white;background:#142e23}#notes{background:#ffffffb8;padding:18px;border-radius:18px}aside h3{margin:10px 0}hr{border:none;border-bottom:1px solid #dbe2de;margin:16px 0}section{width:min(390px,100%);height:min(844px,96%);background:#efefef;border:6px solid #12211b;border-radius:37px;overflow:hidden;display:flex;flex-direction:column;position:relative;box-shadow:0 16px 44px #233b3026;color:#171717}header,#ios{background:#00892f;color:white;display:flex;align-items:center;justify-content:space-between;flex:none}#ios{padding:11px 22px 3px;font-weight:bold;font-size:12px;color:#081b10}#ios i{background:#080c0b;width:100px;height:25px;border-radius:25px;position:absolute;left:50%;transform:translateX(-50%)}header{border-bottom:1px solid #ffffff42;min-height:50px;text-align:center;line-height:1.3;padding:4px}header button{width:48px;min-height:40px;color:white;font-size:20px;display:grid;place-items:center;position:relative}header small{font-size:13px;display:block}header button sup{font-size:10px;position:absolute;top:1px;right:2px;background:#e64022;border-radius:10px;padding:2px 4px}main{overflow:auto;min-height:0;flex:1;scrollbar-width:thin;overscroll-behavior:contain}#bar{height:22px;display:grid;place-items:center;flex:none}#bar:after{content:"";width:126px;height:5px;background:#111;border-radius:10px}.date{padding:4px 10px;color:white;font-weight:bold;background:#171717;font-size:16px}.date:first-child{background:#00892f}.tile{border-radius:0;width:100%;display:flex;text-align:left;align-items:center;padding:8px 11px;gap:8px;line-height:1.22;font-size:13px}.tile div{border-left:5px solid #bde7f4;padding-left:8px;flex:1}.tile b{font-size:12px}.tile svg{color:#135285}.tile .started{border-color:#61c974}.tile .paused{border-color:#edaa42}.tile .closed{border-color:#939b98}svg{vertical-align:middle;flex-shrink:0}.pad{padding:8px}.box{background:white;border-radius:5px;margin:0 0 8px;padding:12px;box-shadow:0 1px 4px #0002;overflow-wrap:anywhere}.row,.line,.actions,.head{display:flex;align-items:center;justify-content:space-between;gap:6px}.head,.line{width:100%;text-align:left;padding:13px 10px;font-size:16px}.line{font-size:14px;border-bottom:1px solid #e6e6e6;border-radius:0}.head span{margin-left:auto;color:#116395}.fold{padding:0}.body{padding:0 10px 12px}.actions{margin-bottom:7px}.actions button,.green,.light,.dark{flex:1;background:#07599c;color:white;border-radius:24px;padding:11px 6px;font-size:13px}.actions button:disabled{background:#cbcbca;color:#444;opacity:1}.green,.light,.dark{background:#00892f;width:100%;display:block;margin:10px 0 0;font-weight:bold}.light{color:#173924;background:#e1eee6}.dark,.actions .dark{background:#202020}.actions .green,.actions .dark{margin:0}.alert{background:#d71652;color:white;padding:10px;border-radius:4px;margin:0 0 8px;font-size:13px;text-align:left;width:100%}.info{background:#e1f4e7;color:#08582c;padding:9px;margin-bottom:8px}.box p,.box small,.body p{color:#565d58;line-height:1.4;font-size:13px;margin:5px 0 12px}input,textarea,select{background:white;border:1px solid #adb7b2;padding:10px;width:100%;border-radius:4px;margin:6px 0 10px;cursor:auto}label{display:block;margin:10px 0}.req{color:#008932}.pair{display:flex;flex:none}.pair button{border-radius:2px;background:#191919;color:white;font-size:12px;padding:11px}.pair .chosen{background:#00892f}.media{display:flex;align-items:center;justify-content:space-between;margin:14px 0;gap:5px}.media button{padding:6px}.media div:first-child{flex:1}.media p{margin:3px 0}.overlay{position:absolute;inset:0;background:#0006;z-index:4;display:flex;align-items:end}.sheet{background:white;border-radius:17px 17px 0 0;padding:18px;width:100%;max-height:95%;overflow:auto}.sheet h3{margin:0 0 12px}.drawer{height:100%;width:80%;border-radius:0;max-height:100%}#notice{position:absolute;bottom:32px;left:12px;right:12px;pointer-events:none;z-index:8;text-align:center}#notice span{background:#142c23;color:white;padding:12px;border-radius:9px;display:inline-block;font-size:13px}canvas{width:100%;touch-action:none;background:#fff;display:block;border:1px solid #bfcac3;cursor:crosshair}img,video{max-width:100%;max-height:300px;display:block;margin:auto}.doc{background:white;padding:18px;margin:10px 0;min-height:420px;font-size:10px}.doc table{border-collapse:collapse;width:100%;margin:14px 0}.doc td{border:1px solid #aaa;padding:7px}.doc h3{text-align:center;margin-top:42px}.fab{position:sticky;bottom:14px;margin-left:auto;display:block;background:#00892f;color:white;padding:14px;box-shadow:0 3px 9px #0004;border-radius:12px}.fab:hover{background:#007a29}footer{display:none}.mini{font-size:12px}.network{display:flex;gap:6px}.network button{font-size:12px;border:1px solid #acbeb3;flex:1}.network .active{background:#142e23;color:white}#rail{margin:14px 0}.note{padding:7px 0;display:flex;gap:9px;align-items:center;font-size:13px}.note i{width:9px;height:9px;border-radius:50%;background:#becac4}.note .on{background:#00892f}
+.mid{display:none}@media(max-width:1000px){#notes{display:none}.mid{display:block;margin-top:8px;background:white}}@media(max-width:740px),(max-height:540px){aside{display:none}body{flex-direction:column;gap:0}footer{display:flex;align-items:center;width:min(440px,100%);gap:5px;flex:none;padding:5px}footer select{min-width:0;flex:1;padding:6px;margin:0;font-size:13px}footer button{background:white;font-size:12px;padding:8px;white-space:nowrap}section{flex:1;min-height:0;width:min(440px,100%);height:auto;max-height:844px;border:none;border-radius:14px 14px 0 0}#ios{display:none}#bar{height:14px}header{min-height:42px;padding:0}.doc{min-height:0}}@media(max-height:490px){#bar{display:none}.tile{padding:6px 10px}.actions button{padding:9px 4px}.sheet{padding:12px}canvas{max-height:135px}.date{font-size:14px}}
+body,button,input,select,textarea{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif}button{line-height:1.4}main{line-height:1.45}header small{font-size:12px}aside h1,main h2,.hero strong{letter-spacing:0}#rail button{line-height:1.25}nav button{white-space:nowrap;font-size:12px}.pair button{white-space:nowrap}.line{overflow-wrap:anywhere}#rail em{flex:none}</style>
+<aside><small>现场服务　 /　 01</small><h1>Jumptech Atom</h1><div>充电桩安装 · 交互模拟</div><button class="mid" data-a="guide">查看当前页交互说明 ›</button><div id="rail"></div><div class="network" id="tools"></div><p>左侧切换示例场景，连续体验请在手机里操作。刷新后清空演示数据。</p></aside>
+<footer><select id="pick" aria-label="页面场景"></select><button data-a="guide">说明</button><button data-a="net" id="mode">在线</button><button data-a="reset">重置</button></footer>
+<section><div id="ios"><span>10:15</span><i></i><span>▮▮▮　◒　▰</span></div><header></header><main></main><div id="bar"></div><div id="modal"></div><div id="notice"></div></section><aside id="notes"></aside>
+<script>
+(()=>{
+const $=s=>document.querySelector(s), E=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const paths={menu:'M3 6h18M3 12h18M3 18h18',back:'M15 4l-8 8 8 8',cloud:'M6 19a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11Z M8 13l3 3 6-6',camera:'M2 7h5l2-3h6l2 3h5v13H2z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0',photo:'M3 3h18v18H3z M3 17l6-6 5 5 3-3 4 4 M15 8h1',scan:'M2 8V3h5m10 0h5v5M2 16v5h5m10 0h5v-5M6 7v10m3-10v10m4-10v10m4-10v10',pen:'M4 16l13-13 4 4-13 13-5 1z M14 6l4 4',refresh:'M20 10a8 8 0 1 0 0 5 M20 4v6h-6'}
+const I=(n,w=22)=>'<svg aria-label="'+n+'" width="'+w+'" height="'+w+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[n]+'"/></svg>'
+const B=(a,t,c='',d=false)=>'<button data-a="'+a+'" class="'+c+'" '+(d?'disabled':'')+'>'+t+'</button>',P=(a,t,d=false)=>B(a,t,'green',d),O=(a,t)=>B(a,t,'light'),L=(a,t,r='›')=>B(a,t+'<span>'+r+'</span>','line'),C=t=>'<div class="box">'+t+'</div>',R=t=>'<div class="row">'+t+'</div>',T=t=>'<p>'+t+'</p>',req=' <b class="req">*</b>'
+const stages=['已收到','已出发','已到达','已开工','已暂停','已完工，待同步','已完成','已终止']
+const scenes=[
+['list','我的工单','截图','按日期分组。艾米莉 已开工，丹尼尔 尚未出发。下拉列表可刷新。','点 丹尼尔 走全流程，或点 艾米莉 直接体验验收。'],
+['invite','邀请与登录','指南','收到短信或邮件邀请后，可设置密码进入 Atom。','用预填的示例信息体验，不要输入真实密码。'],
+['detail','工单详情与出发','指南','后台安排的工单直接进入列表。开始前可以查看资料，表单只读。','依次点 出发、到达现场、开工，观察按钮和字段变化。'],
+['relay','客户勘察资料','指南','配置了 Relay 问卷的工单可以查看客户提前提交的照片。','点缩略图放大。这里用示意图代替真实照片。'],
+['risk','风险评估文件','截图','截图展示了现场风险评估文件和右下角编辑入口。','点绿色铅笔，在模拟表单填写后保存。'],
+['checks','安装检查','截图','检查项按区块展开，任务模板随项目配置而变。','选择答案，留意折叠标题右侧的完成状态。'],
+['post','验收与扫码','截图','现场采集照片、序列号和停车位资料。必填项缺失时 完工 不可用。','点相册或相机添加图片。点条码图标模拟扫描。'],
+['photo','照片与标注','指南','点击照片进入标注，支持画笔颜色、粗细和线型。','在示意图上画线，保存后再点缩略图查看。'],
+['video','视频取证','指南','视频字段可按项目配置启用。示例限制为 3 分钟、500 MB。','可选择本地短视频预览，或模拟录制。'],
+['eic','电气证书','指南','配置证书包后，工程师填写相关数据，后台生成证书。','展开 13 组资料中的任一组。此处仅演示录入逻辑。'],
+['sign','签名与交接','指南','Atom 支持手写签名。示例将签名作为交接必填项。','在签名区拖动鼠标或手指，保存后可返回检查。'],
+['pause','暂停与恢复','指南','暂停时现场进度保留，恢复后可继续填写。','点 继续施工 继续，也可以返回列表查看状态。'],
+['abort','终止工单','指南','终止会关闭工单，保留已经采集的资料并回传后台。','尝试取消和确认，终止后只能查看。'],
+['ready','完工与锁定','指南','必填项完成后才能提交。完成后工程师不能再修改。','已填入示例资料，点击 完工 体验提交。'],
+['sync','离线与同步','指南','联网打开过的任务可以离线执行。离线完工先显示 已完工，待同步。','点击 恢复联网并同步，观察数字变成对勾。'],
+['menu','菜单与账户','推演','截图可见菜单入口，菜单内容、账户页面和重置路径为模拟。','可查看账户、切换联网状态或退出演示账号。']]
+const fields=['安装现场照片','充电桩','序列号照片','充电桩内部照片','停车位']
+const eic=['供电特性','接地方式','主保护导体','主保护等电位连接','总开关','带漏电保护的总开关','检查项目表','备注','配电箱信息','回路信息','回路漏电保护信息','测试结果','附件']
+let jobs,j,page,group,online,folds,slot,pic,backPhoto,ink,drawn,toastId,scrollY=0,invite,selectedEic=0,urls=[]
+function reset(){urls.forEach(u=>URL.revokeObjectURL(u));urls=[];jobs=[['艾米莉·约翰逊','樱草大道23号 WD3 6YZ','09:00'],['丹尼尔·布朗','草甸巷7号 WD4 8XH','14:00'],['奥利维娅·史密斯','桦木巷12号 WD5 2QU','09:00'],['威廉·泰勒','公园路45号 WD6 4PA','09:00']].map(([name,address,time],id)=>({name,address,time,id,s:id?0:3,cached:!id,q:{},photos:fields.map(()=>[]),pending:0,video:[],risk:false}));j=jobs[0];online=true;invite=0;folds=new Set(['post']);go('list')}
+function go(x,g=x){page=x;group=g;render()}
+function toast(t){clearTimeout(toastId);$('#notice').innerHTML='<span>'+t+'</span>';toastId=setTimeout(()=>$('#notice').innerHTML='',2100)}
+function close(){$('#modal').innerHTML=''}
+function modal(t,s,drawer=false){$('#modal').innerHTML='<div class="overlay"><div class="sheet '+(drawer?'drawer':'')+'"><h3>'+t+'</h3>'+s+O('close','关闭')+'</div></div>'}
+function mark(){if(!online)j.pending++}
+function fill(){j.risk=true;Object.assign(j.q,{access:'是',supply:'是',installed:'是',serial:'JT-EV-81642',signature:'sample'});j.photos.forEach(a=>{if(!a.length)a.push('sample')});mark()}
+function jump(x){close();scrollY=0;if(x==='list')return go('list');if(x==='invite'){invite=0;return go('invite')}if(x==='menu'){go('list');return menu()}j=jobs[0];online=true;j.pending=0;j.s=x==='detail'?0:x==='pause'?4:3;j.cached=true;folds=new Set([x]);if(x==='ready'||x==='sync')fill();if(x==='sync'){online=false;j.s=5;j.pending=4;return go('sync')}if(x==='photo'){slot=0;pic=0;if(!j.photos[0].length)j.photos[0].push('sample');backPhoto='job';folds=new Set(['post']);return go('photo')}if(['risk','sign','eic','video'].includes(x))return go(x);go('job',x);if(x==='abort')abort()}
+function guide(){let sc=scenes.find(z=>z[0]===group)||scenes[0];return '<small>依据 · '+sc[2]+'</small><h3>'+sc[1]+'</h3>'+T(sc[3])+T(sc[4])+'<hr><b>当前工单 · '+E(j.name)+'</b>'+['已收到','已出发','已到达','已开工','已完成'].map((x,k)=>'<div class="note"><i class="'+((k<4?j.s>=k:j.s===6)?'on':'')+'"></i>'+x+'</div>').join('')+T('当前状态　'+stages[j.s])+'<hr>'+T('交互模拟，非原版录屏。弹窗、选项、示例数据和未公开布局为推演。文件仅在本页预览，不会上传。')+'<a target="_blank" rel="noopener" href="https://support.jumptech.co.uk/hc/en-gb/articles/20096314575634-How-to-complete-a-job-in-Atom">查看官方操作指南 ↗</a>'}
+function menu(){group='menu';$('#notes').innerHTML=guide();modal('Jumptech Atom',T('亚历克斯·摩根 · 演示工程师')+L('list','我的工单')+L('profile','个人资料')+L('sync','同步状态',online?'在线':'离线')+L('refresh','刷新工单')+L('guide','交互说明')+L('logout','退出登录'),true)}
+function abort(){modal('确定终止工单？',T('终止后工单会关闭，已填资料将保留。')+B('stop','确认终止','dark')+O('close','取消'))}
+function missing(){let q=j.q;return [['risk','风险评估',j.risk],['checks','安装检查',q.access&&q.supply],['post','充电桩安装确认',q.installed],...fields.map((f,n)=>['post',f,j.photos[n].length]),['post','序列号',q.serial?.trim()],['sign','签名',q.signature]].filter(x=>!x[2])}
+function cloud(q){return I('cloud',24)+(q.pending?'<sup>'+q.pending+'</sup>':'')}
+function field(k,t,v=''){return '<label>'+t+'<input data-k="'+k+'" value="'+E(j.q[k]??v)+'"></label>'}
+function pair(k,t){return R('<span>'+t+req+'</span><div class="pair">'+['是','否'].map(x=>B('pair:'+k+':'+x,x,j.q[k]===x?'chosen':'')).join('')+'</div>')}
+function fold(k,t,s){let done=!missing().some(x=>x[0]===k);return '<div class="box fold">'+B('fold:'+k,t+'<span>'+(done?'✓':'◔')+'</span>'+(folds.has(k)?'⌃':'⌄'),'head')+(folds.has(k)?'<div class="body">'+s+'</div>':'')+'</div>'}
+function sample(){return '<svg viewBox="0 0 340 190" width="100%" role="img" aria-label="Sample charger"><rect width="340" height="190" fill="#d5e2df"/><path d="M0 165H340V190H0" fill="#9dadac"/><path d="M0 44H340M0 88H340M0 132H340M70 0V44M230 0V44M110 44V88M300 44V88M50 88V132M260 88V132" stroke="#fff" opacity=".75"/><rect x="131" y="26" width="78" height="100" rx="19" fill="#263a3c"/><rect x="126" y="24" width="78" height="99" rx="19" fill="white"/><rect x="148" y="41" width="35" height="5" rx="2" fill="#00892f"/><circle cx="165" cy="83" r="19" fill="#203337"/><path d="M165 83 C165 200 256 175 230 95" fill="none" stroke="#1a2827" stroke-width="7"/><text x="12" y="180" fill="white" font-size="10">现场照片示意</text></svg>'}
+function media(n){return '<div class="media"><div>'+fields[n]+req+T(['需拍到房屋、停车位和充电桩','安装后的充电桩','设备标签和序列号','设备内部情况','路外停车位'][n])+'</div>'+B('gallery:'+n,I('photo'))+B('camera:'+n,I('camera'))+'</div>'+j.photos[n].map((u,k)=>B('pic:'+n+':'+k,'▧ 照片 '+(k+1)+' ✓','mini')).join('')}
+function job(){
+let q=j.q,miss=missing(),active=j.s===3,locked=j.s>=5
+let s='<div class="actions">'+(locked?B('sync',stages[j.s]):B('advance',['出发','到达现场','开工','暂停','继续施工'][j.s])+B('complete','完工',active&&!miss.length?'green':'',!active||!!miss.length)+B('abort','终止','dark'))+'</div>'
+if(active&&miss.length)s+=B('missing','请补齐所有必填项后再完工。  ('+miss.length+' 项未填)','alert')
+if(j.s===4)s+='<div class="info">工单已暂停，点击“继续施工”恢复。</div>'
+if(locked)s+='<div class="info">'+stages[j.s]+' · 只读</div>'
+if(!active||folds.has('details'))s+=C('<b>'+j.name+'</b>'+T(j.address)+'家用充电桩安装'+L('map','查看地址')+L('doc','现场作业风险评估'))
+else s+=B('fold:details','工单详情　⌄','mini')
+if(!active||folds.has('relay'))s+=C('<b>客户照片</b>'+L('customer','客户勘察 · 停车区域',I('photo')));else s+=B('fold:relay','客户照片　⌄','mini')
+if(!active&&!locked)return s+C(T('开工前仅可查看工单资料。')+L('doc','查看文件'))
+let post=T('请补充安装凭证，带 * 的项目为必填项。')+pair('installed','充电桩是否安装妥当')+media(0)+media(1)+R('<span>充电桩序列号'+req+'</span>'+B('scan',I('scan')))+field('serial','')+media(2)+media(3)+media(4)
+return s+fold('checks','安装检查',pair('access','已检查现场通行条件')+'<br>'+pair('supply','已记录供电信息')+field('notes','补充说明'))+fold('post','安装后验收',post)+C(L('doc','现场作业风险评估'+req,j.risk?'✓':'›')+L('video','视频取证',j.video.length+' ›')+L('eic','电气安装证书')+L('sign','客户签名'+req,q.signature?'✓':'›'))+(active?O('fill','演示 · 补齐必填项'):'')
+}
+function render(keep=false){
+let y=keep?$('main').scrollTop:0;close();$('#notice').innerHTML=''
+$('#rail').innerHTML=scenes.map(([x,t],n)=>B('jump:'+x,'<em>'+String(n+1).padStart(2,'0')+'</em>'+t,x===group?'active':'')).join('')
+$('#pick').innerHTML=scenes.map(([x,t])=>'<option value="'+x+'" '+(x===group?'selected':'')+'>Atom · '+t+'</option>').join('')
+$('#notes').innerHTML=guide();$('#mode').textContent=online?'在线':'离线';$('#tools').innerHTML=B('net',online?'● 切换离线':'○ 恢复联网','active')+B('reset','重置')
+let title=({list:'我的工单',invite:'Jumptech Atom',job:j.name+'<small>'+['8月16日 周三','8月16日 周三','8月17日 周四','8月18日 周五'][j.id]+'　'+j.time+'</small>',risk:'风险评估',sign:'客户签名',photo:'编辑照片',eic:'电气安装证书',video:'视频取证',sync:'同步状态',profile:'个人资料'})[page]
+$('header').innerHTML=B(page==='list'?'menu':'back',I(page==='list'?'menu':'back'))+'<b>'+title+'</b>'+(page==='list'?B('refresh',I('refresh',19)):B('sync',cloud(j)))
+let s='',lock=j.s!==3
+switch(page){
+case 'list':s=jobs.map((u,n)=>(n===1?'':'<div class="date">'+['今天','','明天','2023年8月18日 周五'][n]+'</div>')+B('open:'+n,'<div class="'+(u.s===3?'started':u.s===4?'paused':u.s>=5?'closed':'')+'"><b>'+u.time+' ('+stages[u.s].toUpperCase()+(u.s===3?' 10:08':u.s===0?' 10:07':'')+')</b><br>家用充电桩安装<br>'+u.name+'<br>'+u.address+'</div>'+cloud(u),'tile')).join('');break
+case 'job':s=job();break
+case 'invite':s=C('<h2>欢迎使用 Atom</h2>'+T('演示账号，无需输入登录信息')+(invite===0?P('invite','打开短信邀请')+O('invite','打开邮件邀请')+O('login','已有账号？去登录'):invite===1?T('设置登录密码')+'<input readonly value="••••••••••••">'+P('list','设置示例密码'):T('alex@example.com')+P('list','使用演示账号登录')+O('forgot','忘记密码？')));break
+case 'profile':s=C('<h3>亚历克斯·摩根</h3>'+T('现场工程师 · 演示账号')+field('base','常驻地区','沃特福德')+P('saveprofile','保存')+O('logout','退出登录'));break
+case 'risk':s='<div class="doc"><b>Jumptech</b><h3>现场作业风险评估</h3>示例文件，不可用于实际施工<table>'+[['工程师','亚历克斯·摩根'],['客户',j.name],['地址',j.address],['现场通行条件',j.q.site],['作业区域',j.q.area],['其他情况',j.q.other],['评估状态',j.risk?'已记录':'待填写']].map(([a,b])=>'<tr><td>'+a+'</td><td>'+E(b||'—')+'</td></tr>').join('')+'</table><b>演示 / 01</b></div>'+(lock?T('只读'):B('editrisk',I('pen'),'fab'));break
+case 'sign':s=C(T('请在下方签名，仅使用模拟签名。')+'<canvas width="680" height="350"></canvas>'+(lock?'':O('clear','清空')+P('savesign','保存签名')));break
+case 'photo':s=C('<canvas width="680" height="380"></canvas>'+(lock?'':R('<input type="color" id="color" value="#df2044"><select id="size"><option>2</option><option selected>4</option><option>6</option><option>9</option></select><select id="style"><option>实线</option><option>虚线</option></select>')+P('savepic','保存标注')+O('clear','撤销修改')+O('delete','删除照片')));break
+case 'video':s=C(T('单段视频最长 3 分钟，最大 500 MB。')+j.video.map((u,n)=>(u==='sample'?T('✓ 示例视频 · 00:12'):'<video controls src="'+u+'"></video>')+(lock?'':O('delvideo:'+n,'移除'))).join('')+(lock?'':P('samplevideo','模拟录制')+O('localvideo','选择本地视频')));break
+case 'eic':s=C(T('此示例可选填，不会签发正式证书。')+eic.map((t,n)=>L('eic:'+n,(n+1)+'. '+t,j.q['e'+n]?'✓':'›')).join(''));break
+case 'sync':s=C('<h3>'+(online?'在线':'离线')+'</h3>'+T('模拟连接 Pathway 后台')+jobs.map(u=>L('open:'+u.id,u.name+' · '+stages[u.s],u.pending?u.pending+' 项待同步':'✓')).join('')+P('net',online?'切换至离线模式':'恢复联网并同步')+O('list','返回我的工单'));break
+}
+$('main').innerHTML=page==='list'?s:'<div class="pad">'+s+'</div>'
+if(page==='job'&&lock){document.querySelectorAll('main input,main .pair button,main .media button,main [data-a="scan"]').forEach(el=>el.disabled=true)}
+$('main').scrollTop=y
+if(page==='sign'||page==='photo')paint()
+}
+function paint(){
+let c=$('canvas'),ctx=c.getContext('2d'),sign=page==='sign',src=sign?j.q.signature:j.photos[slot][pic],down=false
+drawn=!!src
+if(src==='sample'&&!sign)src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(sample().replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" height="380" ').replace('width="100%"','width="680"'))
+if(src==='sample'){ctx.font='italic 62px Georgia';ctx.fillText('示例签名',90,190)}
+else if(src){let im=new Image;im.onload=()=>{let r=Math.min(c.width/im.width,c.height/im.height);ctx.drawImage(im,(c.width-im.width*r)/2,(c.height-im.height*r)/2,im.width*r,im.height*r)};im.src=src}
+if(j.s!==3)return
+function point(e){let r=c.getBoundingClientRect();return [(e.clientX-r.项未填)*c.width/r.width,(e.clientY-r.top)*c.height/r.height]}
+c.onpointerdown=e=>{down=true;c.setPointerCapture(e.pointerId);ctx.beginPath();ctx.lineCap='round';ctx.strokeStyle=sign?'#152745':$('#color').value;ctx.lineWidth=sign?5:2*Number($('#size').value);ctx.setLineDash(!sign&&$('#style').value==='虚线'?[16,13]:[]);ctx.moveTo(...point(e))}
+c.onpointermove=e=>{if(down){ctx.lineTo(...point(e));ctx.stroke();drawn=true}}
+c.onpointerup=c.onpointercancel=()=>down=false
+}
+function local(video=false,cam=false){let el=document.createElement('input');el.type='file';el.accept=video?'video/*':'image/jpeg,image/png,image/webp';if(cam)el.capture='environment';el.multiple=!cam&&!video;let u=j,n=slot
+el.onchange=()=>{for(let file of el.files){if(video&&file.size>500000000){toast('文件过大');return}let url=URL.createObjectURL(file);urls.push(url);if(video){let v=document.createElement('video');v.onloadedmetadata=()=>{if(v.duration<=180){u.video.push(url);mark();render()}else toast('视频最长 3 分钟')};v.onerror=()=>toast('视频格式不支持');v.src=url}else{let im=new Image;im.onload=()=>{u.photos[n].push(url);mark();render(true)};im.onerror=()=>toast('图片格式不支持');im.src=url}}};el.click()}
+function update(){let ok=!missing().length,btn=$('[data-a="complete"]');if(btn){btn.disabled=!ok;btn.classList.toggle('green',ok);let a=$('[data-a="missing"]');if(a)a.textContent=ok?'必填项已全部完成 ✓':'剩余必填项 · '+missing().length;if(a)a.style.background=ok?'#00892f':''}}
+function net(){online=!online;if(online)jobs.forEach(q=>{q.pending=0;if(q.s===5)q.s=6});render(true);toast(online?'已同步全部更改':'已离线，数据仅在本次演示中保留')}
+function returnJob(){go('job',j.s===3?'post':'detail');$('main').scrollTop=scrollY}
+function openJob(n){scrollY=0;let u=jobs[n];if(!online&&!u.cached)return modal('尚未下载',T('请联网后先打开这份工单。')+P('net','恢复联网并同步'));j=u;j.cached=true;folds=new Set(j.s===3?['post']:[]);go('job',j.s===3?'post':'detail')}
+function refresh(){render();toast(online?'工单已刷新':'当前离线，显示已缓存工单')}
+let startY
+$('main').addEventListener('touchstart',e=>{startY=page==='list'&&$('main').scrollTop===0?e.touches[0].clientY:null},{passive:true})
+$('main').addEventListener('touchend',e=>{if(startY!=null&&e.changedTouches[0].clientY-startY>65)refresh();startY=null},{passive:true})
+$('#pick').onchange=e=>jump(e.target.value)
+document.addEventListener('input',e=>{let k=e.target.dataset.k;if(k){j.q[k]=e.target.value;if(page==='job'){mark();update()}}})
+document.addEventListener('click',e=>{
+let el=e.target.closest('[data-a]');if(!el)return;let [a,v,w]=el.dataset.a.split(':'),n=Number(v)
+if(page==='job')scrollY=$('main').scrollTop
+if(a==='saverisk'){if(!j.q.site?.trim()||!j.q.area?.trim())return toast('请填写两项必填内容');j.risk=true;mark()}
+close()
+switch(a){
+case 'jump':jump(v);break
+case 'reset':reset();break
+case 'guide':modal('交互说明',guide());break
+case 'net':net();break
+case 'menu':menu();break
+case 'refresh':refresh();break
+case 'back':if(['risk','eic','sign','photo','video'].includes(page))returnJob();else go('list');break
+case 'list':go('list');break
+case 'profile':go('profile','menu');break
+case 'saveprofile':go('list');toast('已保存演示资料');break
+case 'logout':invite=0;go('invite');break
+case 'login':invite=2;render();break
+case 'invite':invite=1;render();break
+case 'forgot':modal('重置密码',T('仅供演示，不会发送邮件。')+P('invite','打开模拟重置链接'));break
+case 'open':openJob(n);break
+case 'sync':case 'sign':case 'video':go(a);break
+case 'eic':if(v===undefined)go('eic');else modal(eic[n],j.s===3?field('e'+n,'示例内容')+P('saveeic','保存'):T(E(j.q['e'+n]||'暂无数据')));break
+case 'saveeic':mark();render(true);break
+case 'advance':j.s=[1,2,3,4,3][j.s];mark();if(j.s===3)folds.add('post');go('job',j.s===4?'pause':j.s===3?'post':'detail');break
+case 'abort':abort();break
+case 'stop':j.s=7;mark();go('list');toast('工单已终止，资料已保留');break
+case 'map':modal(j.name,T(j.address)+T('演示模式下无法打开地图导航。'));break
+case 'customer':modal('客户照片',sample()+T('客户勘察 · 停车区域示例'));break
+case 'fold':folds.has(v)?folds.delete(v):folds.add(v);if(['post','checks','relay'].includes(v))group=v;render(true);break
+case 'pair':j.q[v]=w;mark();render(true);break
+case 'missing':modal('待补充资料',missing().map(([k,t])=>L('find:'+k,t)).join('')||T('已填完全部必填项'));break
+case 'find':if(v==='risk'||v==='sign')go(v);else{folds=new Set([v]);group=v;render();$('[data-a="fold:'+v+'"]').scrollIntoView({block:'start'})}break
+case 'doc':go('risk');break
+case 'editrisk':modal('风险评估',field('site','现场通行条件 *')+field('area','作业区域 *')+field('other','其他情况')+P('saverisk','保存风险评估'));break
+case 'saverisk':render();toast('风险评估已保存');break
+case 'scan':modal('扫描条形码',I('scan',86)+T('模拟扫描 · JT-EV-81642')+P('serial','使用此序列号'));break
+case 'serial':j.q.serial='JT-EV-81642';mark();render(true);break
+case 'camera':case 'gallery':slot=n;modal(fields[n],P('sample','使用示例照片')+O(a==='camera'?'take':'choose',a==='camera'?'拍照或选择文件':'选择本地照片'));break
+case 'take':case 'choose':local(false,a==='take');break
+case 'sample':j.photos[slot].push('sample');mark();render(true);break
+case 'pic':slot=n;pic=Number(w);go('photo');break
+case 'clear':if(page==='sign'){$('canvas').getContext('2d').clearRect(0,0,680,350);drawn=false}else render();break
+case 'savepic':j.photos[slot][pic]=$('canvas').toDataURL();mark();returnJob();break
+case 'delete':j.photos[slot].splice(pic,1);mark();returnJob();break
+case 'savesign':if(!drawn)return toast('请先签名');j.q.signature=$('canvas').toDataURL();mark();returnJob();break
+case 'samplevideo':j.video.push('sample');mark();render();break
+case 'localvideo':local(true);break
+case 'delvideo':j.video.splice(n,1);mark();render();break
+case 'fill':fill();go('job','ready');break
+case 'complete':if(!missing().length)modal('确认完工？',T('确认后将无法再编辑这份工单。')+P('finish','确认完工'));break
+case 'finish':j.s=online?6:5;mark();go('job',online?'ready':'sync');toast(online?'已完工并同步':'已完工，等待联网同步');break
+}
+})
+reset()
+})()
+</script></html>
