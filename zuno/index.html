@@ -1,0 +1,130 @@
+<!doctype html><html lang="zh-CN"><meta name="robots" content="noindex,nofollow"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Zuno · 中文交互预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8eeed;color:#10262c;font:14px Arial,"Microsoft YaHei",sans-serif;height:100vh;height:100dvh;display:flex;align-items:center;justify-content:center;gap:28px;overflow:hidden}aside{width:220px;max-height:96%;overflow:auto;scrollbar-width:thin}h1{letter-spacing:-1px;font-size:24px}h2{font-size:24px;letter-spacing:-.8px;margin:0 0 14px}h3{font-size:16px;margin:12px 0}p,small{color:#596c70;font-size:13px;line-height:1.55}button,select,input,textarea{font:inherit;color:inherit;border:none;border-radius:10px;background:white;padding:11px;max-width:100%}input,textarea,select{border:1px solid #dbe2e1;width:100%;margin:5px 0 12px}input[type=checkbox]{width:auto;accent-color:#16865a}button{cursor:pointer;font-weight:600}button:active{opacity:.65}button:disabled{opacity:.4;cursor:default}aside button{display:block;width:100%;background:none;text-align:left;font-size:13px}aside button:hover,aside .on{background:#11252b;color:white}section{width:min(390px,100%);height:min(844px,97%);background:#f4f5f2;display:flex;flex-direction:column;position:relative;border:6px solid #10242a;border-radius:34px;overflow:hidden;box-shadow:0 18px 36px #13282519}header,nav,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:8px}header{background:#0a1c24;color:white;padding:10px 14px}header button{background:none;padding:8px}header strong{font-size:29px;color:#50fb9a;letter-spacing:-2px;font-style:italic}header .avatar{background:#dae7ed;border-radius:50%;color:#10242a}main{min-height:0;flex:1;padding:16px;overflow:auto;scrollbar-width:thin}article{background:white;border-radius:16px;padding:16px;margin-bottom:12px;overflow-wrap:anywhere}nav{background:white;padding:7px 2px 15px;gap:0}nav button{font-size:11px;font-weight:400;color:#58696f;padding:5px 0;flex:1}nav .on{font-weight:bold;color:#081e24}nav svg{display:block;margin:0 auto 4px;width:21px;height:21px}footer{display:none}.btn,.outline{display:block;border-radius:24px;width:100%;background:#53f89a;margin-top:12px}.outline{border:1px solid #23373a;background:white}.line{width:100%;border-bottom:1px solid #edf0ef;border-radius:0;text-align:left;padding:14px 0;display:flex;justify-content:space-between;gap:6px}.line:last-child{border:0}.tag{font-size:10px;letter-spacing:.6px;font-weight:bold;background:#ebe8ff;color:#4437a8;border-radius:4px;padding:4px 6px;display:inline-block}.bolt{background:#b8f6d9;padding:9px;border-radius:10px;font-size:21px}.price{margin-left:auto;font-size:20px}.alert{background:#fff0db;width:100%;text-align:left;color:#774405;font-size:13px}.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.grid button{padding:12px 0;background:#f1f4f3}.grid .yes,.yes{background:#b4f6d1}.grid .book{background:#10242a;color:white}.photos{grid-template-columns:repeat(3,1fr)}.photos button{font-size:12px}.shade{position:absolute;inset:0;background:#00162266;display:flex;align-items:end}.sheet{width:100%;margin:0;max-height:96%;overflow:auto}.toast{position:absolute;bottom:20%;background:#152e34;color:white;left:8%;right:8%;border-radius:12px;text-align:center;padding:12px;pointer-events:none}progress{width:100%;accent-color:#129961}#notes{background:#ffffff99;padding:16px;border-radius:16px}label{display:block}a{color:#156b52}
+@media(max-width:940px){#notes{display:none}}@media(max-width:680px),(max-height:530px){aside{display:none}body{flex-direction:column;gap:0}footer{display:flex;width:min(440px,100%);padding:4px 8px;flex:none}footer select{margin:0;width:auto;flex:1;padding:6px}footer button{padding:7px;font-size:12px}section{width:min(440px,100%);height:auto;flex:1;max-height:844px;border:0;border-radius:16px 16px 0 0}header{padding:4px 12px}header strong{font-size:24px}nav{padding:3px}main{padding:12px}h2{font-size:21px;margin-bottom:10px}}@media(max-height:460px){header button{padding:5px}nav svg{height:17px;margin-bottom:2px}nav button{padding:3px}article{padding:12px}main{padding:10px 14px}h3{margin:9px 0}.alert{padding:8px}.btn,.outline{padding:9px;margin-top:8px}}
+.line>.row{width:100%}@media(max-height:460px){main h2{display:inline-block;margin-right:12px;font-size:17px}.alert{width:auto;font-size:11px}main h3{font-size:14px;margin:6px 0}.line{padding:7px 0;margin-bottom:5px}article p{margin:5px 0}article{padding:9px 12px}}body,button,input,select,textarea{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif}button{line-height:1.4}main{line-height:1.45}header small{font-size:12px}aside h1,main h2,.hero strong{letter-spacing:0}#rail button{line-height:1.25}nav button{white-space:nowrap;font-size:12px}.pair button{white-space:nowrap}.line{overflow-wrap:anywhere}#rail em{flex:none}</style>
+<aside><h1>Zuno 交互预览</h1><p>官方流程 · 模拟界面</p><div id="list"></div><button data-a="reset">↻　重置演示</button></aside>
+<footer><select aria-label="场景" id="pick"></select><button data-a="note">模拟说明</button><button data-a="reset">重置</button></footer>
+<section><header></header><main></main><nav></nav><div id="popup"></div><div id="msg"></div></section>
+<aside id="notes"></aside>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const scenes=[
+['home','工单大厅','标准派单与区域抢单并存。点击工单标题看详情，也可以直接接受或拒绝。'],
+['offer','接单详情','接单后进入 工作日程，展示完整地址和联系方式。'],
+['diary','工作日程','按预约日期查看任务。打开工单，可发送预计到达时间。'],
+['cal','可接单日历','空白日期可切换，深色日期已预约。区域抢单不受可接单设置限制。'],
+['job','现场执行','发送 预计到达时间 后，进入安装任务清单。演示日期为 2026 年 12 月 21 日。'],
+['tasks','安装验收','依次填写安装表、添加照片和两份证书、完成客户指导。可用快捷按钮填入示例资料。'],
+['review','提交审核','提交后等待审核，通过后可以查看发票。演示中可手动模拟审核结果。'],
+['invoice','发票结算','主安装商可按时间筛选发票，打开预览并模拟分享。'],
+['profile','个人中心','查看资质、收入参考、发票和服务区域。'],
+['signup','注册认证','使用示例信息体验账号、地址、企业、身份、服务区域与资质申请。'],
+['store','材料商城','商城使用全屏界面，关闭后回到原来的位置。'],
+['help','在线客服','从工单内发起咨询会携带工单信息。'],
+['late','逾期工单','已过预约日期且未提交的工单，需补交资料或联系客服。']]
+const titles=['充电桩安装表','安装照片','电气安装证书','建筑法规合规证书','客户使用指导']
+const B=(a,t,c='',d=false)=>'<button data-a="'+a+'" class="'+c+'" '+(d?'disabled':'')+'>'+t+'</button>',P=(a,t,d)=>B(a,t,'btn',d),O=(a,t)=>B(a,t,'outline'),L=(a,t,r='›')=>B(a,t+'<span>'+r+'</span>','line'),C=t=>'<article>'+t+'</article>',H=t=>'<h2>'+t+'</h2>',T=t=>'<p>'+t+'</p>',R=t=>'<div class="row">'+t+'</div>',F=(k,t,v='',type='text')=>'<label>'+t+'<input data-k="'+k+'" type="'+type+'" value="'+esc(D[k]??v)+'"></label>'
+let page,stack,jobs,i,D,avail,m,cart,step,chat,ctx,ref,delay,platform,group
+function reset(){page='home';stack=[];i=m=cart=step=platform=0;D={};avail=new Set;chat=[];ctx='';jobs=[['詹姆斯·威尔逊','利兹','LS6 2AB',350,21],['奥利维娅·琼斯','布拉德福德','BD1 4AA',375,22],['萨姆·泰勒','利兹','LS2 3AB',330,19]].map(([name,city,zip,fee,day],n)=>({name,city,zip,fee,day,id:'EV-210'+(n+1),state:n===2?'已预约':'待接单',tasks:new Set,photos:new Set}));render()}
+function go(x,root=false){if(root)stack=[];else if(x!==page)stack.push(page);page=x;render()}
+function modal(t,s){$('#popup').innerHTML='<div class="shade"><article class="sheet"><h3>'+t+'</h3>'+s+O('close','关闭')+'</article></div>'}
+function toast(s){clearTimeout(delay);$('#msg').innerHTML='<div class="toast">'+s+'</div>';delay=setTimeout(()=>$('#msg').innerHTML='',1800)}
+function jump(x){i=0;if(['home','offer'].includes(x)){reset()}if(['job','diary','tasks','cal'].includes(x))jobs[0].state='已预约';if(['review','invoice'].includes(x)){jobs[0].state=x==='review'?'审核中':'已完成';fill()}if(x==='signup')step=0;ctx='';go(x,true)}
+function fill(){jobs[i].tasks=new Set([0,1,2,3,4]);jobs[i].photos=new Set(Array.from({length:19},(_,k)=>k))}
+function offer(n,full=false){let j=jobs[n];return C((n===1?'<span class="tag">区域抢单 · 先到先得</span>':'')+B('view:'+n,R('<span class="bolt">ϟ</span><div><span class="tag">待接单</span><br>充电桩安装</div><b class="price">£'+j.fee+'</b>'),'line')+R(j.city+'<small>'+j.zip+'</small>')+T('12月'+j.day+'日 · '+(n?'13:00 – 16:00':'09:00 – 12:00'))+(full?'<b>'+j.name+'</b>'+T('BOXT · 家用充电桩 · 7 千瓦'):'')+R(O('decline:'+n,'拒绝')+P('accept:'+n,'接单')))}
+const paths=['M3 10L12 3l9 7v11h-6v-7H9v7H3Z','M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M8 14h2m4 0h2','M4 4h16v16H4zM4 9h16M8 14l3 3 5-5','M3 4h3l2 12h11l2-9H7M9 20h1m7 0h1','M4 4h16v13H9l-5 4zM8 9h8m-8 4h5']
+function render(){
+$('#popup').innerHTML=$('#msg').innerHTML=''
+group=({form:'tasks',photos:'tasks',cert:'tasks',brc:'tasks',walk:'tasks',app:'tasks',bill:'invoice',qual:'profile',earn:'profile',basket:'store'})[page]||page
+let sc=scenes.find(x=>x[0]===group),shop=group==='store',j=jobs[i],s=''
+$('#list').innerHTML=scenes.map(([x,t],k)=>B('jump:'+x,String(k+1).padStart(2,'0')+'　'+t,x===group?'on':'')).join('')
+$('#pick').innerHTML=scenes.map(([x,t])=>'<option value="'+x+'" '+(x===group?'selected':'')+'>Zuno · '+t+'</option>').join('')
+$('#notes').innerHTML='<b>'+sc[1]+'</b>'+T(sc[2])+T('此为交互模拟，非原版录屏。数据仅供演示，请勿填写真实资料。')+O('jump:home','重新体验接单')
+$('header').innerHTML=(page==='home'?'<strong>zuno</strong>':B('back','‹ 返回')+'<b>'+(shop?'Zuno 商城':'zuno')+'</b>')+(shop?B('exit','关闭'):R((page==='help'?'':B('chat','客服'))+B('go:profile','我','avatar')))
+$('nav').innerHTML=shop||page==='signup'?'':['首页','工作日程','可接单日历','商城','帮助'].map((x,k)=>B(['root:home','root:diary','root:cal','go:store','chat'][k],'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="'+paths[k]+'"/></svg>'+x,['home','diary','cal','store','help'][k]===group?'on':'')).join('')
+$('nav').style.display=shop||page==='signup'?'none':'flex'
+const booked=jobs.filter(q=>q.state!=='待接单'&&q.state!=='已拒绝'),entry=q=>C('<span class="tag">'+q.state.toUpperCase()+'</span>'+L('open:'+jobs.indexOf(q),'12月'+q.day+'日 · 充电桩安装','£'+q.fee+' ›')+T(q.name+' · '+q.city))
+switch(page){
+case 'home':s=H('待接工单')+(jobs[2].state==='已预约'?B('go:late','◷　有 1 个逾期工单待处理　 ›','alert'):'')+jobs.map((q,n)=>q.state==='待接单'?'<h3>'+(n?'明天，12月22日':'今天，12月21日')+'</h3>'+offer(n):'').join('')+(!jobs.some(q=>q.state==='待接单')?C('暂无待接工单'+P('root:diary','查看工作日程')):'')+C(L('go:earn','工种与平均收入')+L('go:store','材料商城'));break
+case 'offer':s=H('工单详情')+(j.state==='待接单'?offer(i,true):entry(j));break
+case 'diary':s=H('我的日程')+booked.sort((a,b)=>a.day-b.day).map(entry).join('')+O('root:cal','设置可接单日期');break
+case 'late':s=H('逾期工单')+(jobs[2].state==='已预约'?entry(jobs[2]):T('暂无待接工单'));break
+case 'cal':{let d=new Date(2026,11+m,1),g='一二三四五六日'.split('').map(x=>'<b>'+x+'</b>').join('')+'<span></span>'.repeat((d.getDay()+6)%7);for(let k=1;k<=new Date(2026,12+m,0).getDate();k++){let q=!m&&booked.find(z=>z.day===k),key=m*100+k;g+=B(q?'open:'+jobs.indexOf(q):'day:'+key,k+(q?'✓':avail.has(key)?'•':''),q?'book':avail.has(key)?'yes':'',!q&&!m&&(k<21||k===27))}s=H('可接单日历')+C(R(B('month:-1','‹','',!m)+d.toLocaleDateString('zh-CN',{month:'long',year:'numeric'})+B('month:1','›','',m===5))+'<div class="grid">'+g+'</div>')+T('绿色表示可接单，深色表示已有预约。<br>过去的日期和锁定日期无法修改。');break}
+case 'job':s=H('充电桩安装')+C('<span class="tag">已预约</span><h3>'+j.name+'</h3>'+T('示例巷12号, '+j.city+' '+j.zip+'<br>'+'12月'+j.day+'日 · '+j.id+' · £'+j.fee)+R(O('demo','拨打电话')+O('demo','路线导航')))+C('家用充电桩 · 7 千瓦'+T('材料由 BOXT 提供。'))+P('eta',j.eta?'预计到达时间已发送 · '+j.eta:'发送预计到达时间')+O('go:tasks','安装任务清单')+O('chat','咨询此工单');break
+case 'tasks':s=H('安装任务清单')+C(j.id+' · '+j.tasks.size+' / 5<progress max="5" value="'+j.tasks.size+'"></progress>'+titles.map((x,k)=>L('go:'+['form','photos','cert','brc','walk'][k],(j.tasks.has(k)?'✓ ':'○ ')+x)).join(''))+P('submit','提交审核',j.tasks.size!==5)+O('fill','演示 · 一键补齐全部资料')+O('chat','联系在线客服反馈问题');break
+case 'form':{let f=j.id;s=H(titles[0])+C(F(f+'name','客户姓名',j.name)+F(f+'tel','联系电话','07700900123')+F(f+'addr','安装地址','示例巷12号, '+j.city)+'<label><input type="checkbox" id="land" '+(j.land?'checked':'')+'> 房东</label>'+(j.land?F(f+'owner','房东地址','示例路22号'):'')+F(f+'business','企业注册地址','示例街1号')+F(f+'phone','企业电话','07700900124')+F(f+'reg','注册编号','EX-001')+F(f+'serial','充电桩序列号','EV-001')+F(f+'work','施工内容','已安装并完成测试')+P('done:0','保存并继续'));break}
+case 'photos':{let count=[...j.photos].filter(k=>k<19).length;s=H(titles[1])+T(count+' / 19 张必传照片，另有 3 张选传')+O('addall','演示 · 补齐必传照片')+'<br><div class="grid photos">'+Array.from({length:22},(_,k)=>B('photo:'+k,(j.photos.has(k)?'✓ ':'+ ')+(k+1)+(k>18?' 选填':''),j.photos.has(k)?'yes':'')).join('')+'</div>'+P('done:1','保存照片',count<19);break}
+case 'cert':case 'brc':{let k=page==='cert'?2:3;s=H(titles[k])+C(T('请添加一张照片或一份 PDF 文件。')+P('done:'+k,'使用示例 PDF')+O('done:'+k,'模拟拍照上传'));break}
+case 'walk':s=H('向客户演示如何使用')+C(['介绍充电桩','演示操作方法','说明保修与维护方式','介绍客户端应用'].map(x=>'<label><input type="checkbox"> '+x+'</label>').join('')+P('go:app','完成'));break
+case 'app':s=H('下载 BOXT 应用')+C(R(B('os:0','iOS',platform?'':'yes')+B('os:1','安卓',platform?'yes':''))+T((platform?'谷歌应用商店':'苹果应用商店')+' · 二维码占位图')+P('done:4','完成'));break
+case 'review':s=H(j.state)+C('<h3>'+j.id+' · £'+j.fee+'</h3>'+T(j.name+' · '+j.city)+(j.state==='已完成'?P('go:invoice','查看发票'):P('approve','演示 · 审核通过')))+O('root:diary','返回工作日程');break
+case 'invoice':s=H('发票')+R(F('from','开始日期','2026-12-01','date')+F('to','结束日期','2026-12-21','date'))+'<div id="bills"></div>';break
+case 'bill':s=H('发票 · '+ref[1])+C('<h3>Zuno · 发票样本</h3>'+T('亚历克斯·摩根 · '+ref[0])+L('demo','充电桩安装','£'+ref[2])+P('share','分享 PDF'));break
+case 'profile':s=H('个人中心')+C('<b>亚历克斯·摩根</b>'+T('主安装商 · 利兹')+L('go:invoice','发票')+L('go:qual','资质认证')+L('go:earn','工种与平均收入')+L('regions','服务区域')+L('chat','帮助与支持'))+O('register','演示 · 新用户注册');break
+case 'earn':s=H('工种与平均收入')+C(['充电桩安装','光伏安装','独立储能电池安装','锅炉安装','锅炉保养','锅炉维修','空调安装','热泵安装','常规电工作业'].map((t,k)=>L('rates',t,'£'+[350,1675,790,745,65,145,1050,3350,195][k])).join(''))+P('back','知道了');break
+case 'signup':{let t=['创建账号','居住地址','公司信息','身份验证','服务区域','必备材料','申请安装资质'];s=T('步骤 '+(step+1)+' / 7 · 仅供演示')+H(t[step])+C([F('email','电子邮箱','alex@example.com')+F('pw','示例密码','ExampleDemo2026!','password')+F('first','姓名','亚历克斯·摩根')+F('mobile','手机号码','07700900123')+'<label><input type="checkbox" checked> 同意用户许可协议和隐私政策</label>',F('zip','邮编','LS6 2AB')+F('address','地址','示例巷12号'),'<select><option>个体经营者</option><option>有限公司</option></select>'+L('demo','公众责任险','上传')+L('demo','车辆保险','上传'),L('demo','护照或身份证件','上传')+L('demo','身份核验照片','拍照'),regions(),L('demo','基础犯罪记录审查','上传'),'电工资质已通过审核'][step])+P('next',step===6?'申请充电桩安装资质':'继续')+(step?O('prev','上一步'):'');break}
+case 'qual':s=H('资质认证')+C('电工资质已通过审核 ✓'+T('充电桩安装培训证书')+O('attach',D.doc?'✓ 已添加证书':'添加示例证书')+P('apply',D.sent?'审核中':'提交申请',!D.doc||D.sent));break
+case 'store':s=H('Zuno 商城')+'<article style="background:#412ce8;color:white"><h2>为下一单备齐材料</h2>下一个工作日送达</article>'+C('<b>充电线挂架</b>'+T('£24.00')+P('add','加入购物车'))+O('go:basket','查看购物车 ('+cart+')');break
+case 'basket':s=H('购物车')+C('充电线挂架'+R(B('minus','−')+'数量 '+cart+B('add','+'))+'合计 £'+cart*24+P('checkout','模拟结账',!cart));break
+case 'help':s=H('Zuno 客服')+T(ctx||'通用咨询')+C('你好，有什么可以帮你？')+chat.filter(x=>x[0]===ctx).map(x=>C(esc(x[1]))+T('演示 · 已收到消息')).join('')+'<textarea id="text" placeholder="请输入消息…"></textarea>'+P('send','发送');break
+}
+$('main').innerHTML=s;$('main').scrollTop=0;if(page==='invoice')bills()
+}
+function regions(){return ['利兹','布拉德福德','约克','曼彻斯特'].map((x,k)=>'<label><input type="checkbox" data-region="'+x+'" '+((D[x]??(k<2))?'checked':'')+'> '+x+'</label>').join('')}
+let rows=[]
+function bills(){rows=jobs.filter(j=>j.state==='已完成').map(j=>['2026-12-21',j.id,j.fee]).concat([['2026-12-08','EV-1803',350],['2026-11-20','EV-1701',320]]).filter(v=>v[0]>=(D.from??'2026-12-01')&&v[0]<=(D.to??'2026-12-21'));$('#bills').innerHTML=rows.map((v,k)=>C(L('bill:'+k,v[1]+' · '+v[0],'£'+v[2]+' ›'))).join('')||T('此时段内暂无发票。')}
+document.addEventListener('input',e=>{let el=e.target;if(el.dataset.k){D[el.dataset.k]=el.value;if(page==='invoice')bills()}if(el.dataset.region)D[el.dataset.region]=el.checked})
+document.addEventListener('change',e=>{if(e.target.id==='pick')jump(e.target.value);if(e.target.id==='land'){jobs[i].land=e.target.checked;render()}})
+document.addEventListener('click',e=>{
+let el=e.target.closest('[data-a]');if(!el)return
+let [a,v]=el.dataset.a.split(':'),k=Number(v),j=jobs[i],sc=scenes.find(x=>x[0]===group)
+if(a==='sendeta')j.eta=$('#arrival').value
+$('#popup').innerHTML=''
+switch(a){
+case 'reset':reset();break
+case 'jump':jump(v);break
+case 'note':modal(sc[1],T(sc[2])+T('根据官方流程模拟，非原版录屏。数据仅供演示，请勿填写真实信息。'));break
+case 'go':case 'root':go(v,a==='root');break
+case 'back':page=stack.pop()||'home';render();break
+case 'exit':while(stack.at(-1)==='store')stack.pop();page=stack.pop()||'home';render();break
+case 'view':i=k;go('offer');break
+case 'accept':case 'decline':i=k;modal(a==='accept'?'确认接下这份工单？':'确认拒绝这份工单？',T(a==='accept'?jobs[k].city+' · '+'12月'+jobs[k].day+'日 · £'+jobs[k].fee:k?'拒绝区域工单不会影响接单率。':'拒绝此工单可能影响接单率。')+P(a==='accept'?'book':'reject',a==='accept'?'确认接单并加入日程':'拒绝工单'));break
+case 'book':j.state='已预约';go('diary',true);toast('已将工单加入日程');break
+case 'reject':j.state='已拒绝';go('home',true);toast('已拒绝工单');break
+case 'open':i=k;go(jobs[k].state==='已预约'?'job':'review');break
+case 'day':avail.has(k)?avail.delete(k):avail.add(k);render();toast('可接单日期已更新');break
+case 'month':m+=k;render();break
+case 'eta':modal('预计到达时间','<input id="arrival" type="time" value="'+(j.eta||'09:30')+'">'+P('sendeta','发送预计到达时间'));break
+case 'sendeta':render();toast(j.eta?'预计到达时间已发送 · '+j.eta:'请选择预计到达时间');break
+case 'done':j.tasks.add(k);while(stack.length&&stack.at(-1)!=='tasks')stack.pop();stack.pop();go('tasks',true);break
+case 'addall':for(let n=0;n<19;n++)j.photos.add(n);render();break
+case 'photo':if(j.photos.has(k)){j.photos.delete(k);if(k<19)j.tasks.delete(1);render()}else modal('照片 '+(k+1),['拍照','相册','PDF'].map(t=>L('upload:'+k,t)).join(''));break
+case 'upload':j.photos.add(k);render();break
+case 'os':platform=k;render();break
+case 'fill':fill();render();break
+case 'submit':modal('确认提交审核？',T('已完成全部 5 项任务。')+P('confirm','提交'));break
+case 'confirm':j.state='审核中';go('review',true);break
+case 'approve':j.state='已完成';render();break
+case 'bill':ref=rows[k];go('bill');break
+case 'share':modal('分享发票',L('demo','邮件')+L('demo','保存到文件'));break
+case 'regions':modal('服务区域',regions());break
+case 'register':step=0;go('signup');break
+case 'next':if(step===6)go('qual');else{step++;render()}break
+case 'prev':step--;render();break
+case 'attach':D.doc=true;render();break
+case 'apply':D.sent=true;render();break
+case 'rates':toast('单笔工单参考收入');break
+case 'add':cart++;render();toast('已加入购物车');break
+case 'minus':cart=Math.max(0,cart-1);render();break
+case 'checkout':modal('收货地址',F('delivery','地址','示例巷12号')+P('order','模拟下单'));break
+case 'order':cart=0;render();toast('模拟下单成功');break
+case 'chat':ctx=['job','tasks','review'].includes(group)?j.id+' · 充电桩安装':'';go('help');break
+case 'send':if($('#text').value.trim()){chat.push([ctx,$('#text').value]);render();$('main').scrollTop=$('main').scrollHeight}break
+case 'demo':toast('仅供演示，未发送数据');break
+}
+})
+reset()
+})()
+</script></html>
